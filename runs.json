@@ -1,5 +1,5 @@
 {
-  "count": 39,
+  "count": 40,
   "runs": [
     {
       "id": "f2b8c1d47a90",
@@ -711,6 +711,26 @@
       "advanced": [],
       "errors": [],
       "retries": 0
+    },
+    {
+      "id": "c4e1f7a92b06",
+      "at": "2026-12-01T12:50Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "Rule 0 had nothing to build (37/37, remaining 0). Advanced row 14 (page-sweep restores): page-guard honours a repository's own `site: false` declaration, gated on the tree, 35/35 selftest checks, vault PR #1; rows 1-5 have no toolchain and rows 6-13 each still name an unmerged PR (145 open, 0 merged since 2026-11-30). All four drsoam modes ran with DEGRADED [] and none is publishable (traffic 2596->7 lines, dispatch 403). Health: dance-fight's manifest drift reproduced and repaired (PR #8), open-materia-medica's version job diagnosed to step 5 and fixed in app-builder (PR #24).",
+      "files": {
+        "WORKLIST.md": {},
+        "STATE.json": {},
+        "PROGRESS.log": {}
+      },
+      "advanced": [
+        "page-sweep restores"
+      ],
+      "errors": [
+        "refresh dispatch 403 (Actions:write)",
+        "re-run 403 (Actions:write)"
+      ],
+      "retries": "0"
     }
   ],
   "lost_lines": []
