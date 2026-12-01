@@ -1,5 +1,5 @@
 {
-  "count": 33,
+  "count": 39,
   "runs": [
     {
       "id": "f2b8c1d47a90",
@@ -587,6 +587,128 @@
       "advanced": [
         "All4ONE"
       ],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "f7770eadd1a2",
+      "at": "2026-11-27T00:42:35Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced open-materia-medica (hyphen read as a space, PR #11) and repaired kosh CI (PR #25)",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 64
+        },
+        "STATE.json": {
+          "lines": 844
+        },
+        "PROGRESS.log": {
+          "lines": 520
+        }
+      },
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "2df5d28a6f99",
+      "at": "2026-11-27T07:05:11Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced SmartNotes (prettier config + ignore + guard, PR #11), refreshed all four drsoam modes as a verification, health clean",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 76
+        },
+        "STATE.json": {
+          "lines": 847
+        },
+        "PROGRESS.log": {
+          "lines": 523
+        }
+      },
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "a6ed2c2f805d",
+      "at": "2026-11-28T18:58Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced conqueror-os (Journal localised, 36 keys, 174 assertions, PR #25 stacked); all four drsoam modes run as a verification (store/posts unchanged, plan 156->195 repos, dashboard not publishable, dispatch refused 403); health found 7 red runs, all dead-lettered or new-and-diagnosed, no repair landed; one PR opened on a dead-lettered item and closed on the spot",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 66
+        },
+        "STATE.json": {
+          "lines": 869
+        },
+        "PROGRESS.log": {
+          "lines": 562
+        }
+      },
+      "advanced": [
+        "conqueror-os"
+      ],
+      "errors": [
+        "refresh dispatch 403 (Actions:write)",
+        "re-run 403 (Actions:write)",
+        "11 private repos 403 on actions/runs"
+      ],
+      "retries": 0
+    },
+    {
+      "id": "ccb5b116e839",
+      "at": "2026-11-29T00:55:21Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced All4ONE row 7 (Split a Bill Unequally, 407th tool, PR #32, CI green); all four drsoam modes ran with DEGRADED [] and none publishable (traffic 2596->7 lines, dispatch refused); health: kosh repaired with PR #26, a2z named and deliberately not repaired",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "3e5f545a9c0b",
+      "at": "2026-11-29T06:44:52Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "Rule 0 had nothing to build (37/37, next none); advanced open-materia-medica row 7 with dotted-abbreviation search (PR #12, 144 assertions, 21/21 mutations red, stacked so no CI check runs); all four drsoam modes ran with DEGRADED [] and none publishable (traffic empty, dispatch 403 probed without spending an attempt); health swept 199 repos, repaired TaskMeet's tracked node_modules symlink with PR #1, named a2z again and did not touch 8 dead-lettered/owner-ignored reds",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 53
+        },
+        "STATE.json": {
+          "lines": 883
+        },
+        "PROGRESS.log": {
+          "lines": 573
+        }
+      },
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "b3894df88d2d",
+      "at": "2026-12-01T06:44:09Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced conqueror-os row 10 (Trackers view localised, 60 keys x 3 languages, 68 assertions, PR #26); all four drsoam modes ran with DEGRADED [] and none publishable (dispatch dead-lettered at 3, not spent); health: kitbox repaired with PR #3 after rebuilding drifted artifacts, INDIA not reproducible and not re-runnable, nodus/mnemosyne/eon still red and named",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 184
+        },
+        "STATE.json": {
+          "lines": 917
+        },
+        "PROGRESS.log": {
+          "lines": 625
+        }
+      },
+      "advanced": [],
       "errors": [],
       "retries": 0
     }
