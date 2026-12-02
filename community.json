@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "totals": {
-    "stars": 192,
-    "forks": 1,
-    "watchers": 192
+    "stars": 193,
+    "forks": 2,
+    "watchers": 193
   },
   "repos": [
     {
@@ -12,6 +12,13 @@
       "forks": 0,
       "watchers": 3,
       "html_url": "https://github.com/drsamonline/NEO"
+    },
+    {
+      "name": "MyChrome",
+      "stars": 2,
+      "forks": 1,
+      "watchers": 2,
+      "html_url": "https://github.com/drsamonline/MyChrome"
     },
     {
       "name": "lofi-studio-pro",
@@ -47,6 +54,34 @@
       "forks": 1,
       "watchers": 1,
       "html_url": "https://github.com/drsamonline/neon-runner"
+    },
+    {
+      "name": "The_Browser",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "html_url": "https://github.com/drsamonline/The_Browser"
+    },
+    {
+      "name": "ULTIMATE-WINDOWS-OPTIMIZER",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "html_url": "https://github.com/drsamonline/ULTIMATE-WINDOWS-OPTIMIZER"
+    },
+    {
+      "name": "control-panel",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "html_url": "https://github.com/drsamonline/control-panel"
+    },
+    {
+      "name": "KILN",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "html_url": "https://github.com/drsamonline/KILN"
     },
     {
       "name": "canteen-lan",
@@ -89,13 +124,6 @@
       "forks": 0,
       "watchers": 1,
       "html_url": "https://github.com/drsamonline/idle-city-ages-of-growth"
-    },
-    {
-      "name": "MyChrome",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "html_url": "https://github.com/drsamonline/MyChrome"
     },
     {
       "name": "dance-fight",
@@ -196,13 +224,6 @@
       "html_url": "https://github.com/drsamonline/TaskMeet"
     },
     {
-      "name": "KILN",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "html_url": "https://github.com/drsamonline/KILN"
-    },
-    {
       "name": "corpus-extendum",
       "stars": 1,
       "forks": 0,
@@ -215,13 +236,6 @@
       "forks": 0,
       "watchers": 1,
       "html_url": "https://github.com/drsamonline/app-jacquard"
-    },
-    {
-      "name": "The_Browser",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "html_url": "https://github.com/drsamonline/The_Browser"
     },
     {
       "name": "a2z",
@@ -896,13 +910,6 @@
       "html_url": "https://github.com/drsamonline/TTB"
     },
     {
-      "name": "control-panel",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "html_url": "https://github.com/drsamonline/control-panel"
-    },
-    {
       "name": "dumps-4",
       "stars": 1,
       "forks": 0,
@@ -1106,13 +1113,6 @@
       "html_url": "https://github.com/drsamonline/repertory-reader"
     },
     {
-      "name": "ULTIMATE-WINDOWS-OPTIMIZER",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "html_url": "https://github.com/drsamonline/ULTIMATE-WINDOWS-OPTIMIZER"
-    },
-    {
       "name": "ntet-course-source",
       "stars": 1,
       "forks": 0,
@@ -1310,6 +1310,15 @@
     }
   ],
   "forks": {
+    "MyChrome": [
+      {
+        "who": "w-noah",
+        "full_name": "w-noah/MyChrome-new",
+        "url": "https://github.com/w-noah/MyChrome-new",
+        "stars": 0,
+        "created": "2026-12-02"
+      }
+    ],
     "neon-runner": [
       {
         "who": "stateloop-connected",
@@ -1320,7 +1329,7 @@
       }
     ]
   },
-  "forked_repos": 1,
+  "forked_repos": 2,
   "external": {
     "issues": 4,
     "prs": 62,
@@ -1348,6 +1357,12 @@
         "repo": "forge",
         "url": "https://github.com/drsamonline/forge/issues/16",
         "who": "github-actions[bot]"
+      },
+      {
+        "title": "CI: bump rust-toolchain from 1.99.1 to 1.100.1",
+        "repo": "The_Browser",
+        "url": "https://github.com/drsamonline/The_Browser/pull/35",
+        "who": "dependabot[bot]"
       },
       {
         "title": "ci: bump drsamonline/app-builder/.github/workflows/build.yml from a1dfa124cbc55390598295a0c8be54dae33696c0 to f181238a709f3b124dbf30e1f7c6835ccbe6321f",
@@ -1659,12 +1674,6 @@
         "title": "CI: Bump drsamonline/app-builder/.github/workflows/pages.yml from 34fa725eac5ea93ea276c2db375a4f1004123a62 to 0efc615b7d9e3dae1afee2c171b9bd82922fb69c",
         "repo": "The_Browser",
         "url": "https://github.com/drsamonline/The_Browser/pull/33",
-        "who": "dependabot[bot]"
-      },
-      {
-        "title": "CI: Bump rust-toolchain from 1.99.1 to 1.100.0",
-        "repo": "The_Browser",
-        "url": "https://github.com/drsamonline/The_Browser/pull/32",
         "who": "dependabot[bot]"
       },
       {
