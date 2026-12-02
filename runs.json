@@ -2,32 +2,6 @@
   "count": 40,
   "runs": [
     {
-      "id": "f2b8c1d47a90",
-      "at": "2026-11-02T12:55:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advanced neon-engine: tests/world.cjs, 18 assertions on the two-floor interior, checked to bite 4 ways, CI green (41447210380); app-indian-nutrition-tracker gated on IFCT's own reproduction clause, attempts 2; refresh all four modes ran (curl transport; public list narrower so nothing hand-committed), dashboard+knowledge dispatched; forge health.yml notify repaired (issues:write + github.token)",
-      "files": {
-        "neon-engine": "https://github.com/drsamonline/neon-engine/commit/93c42b532e2b2b4f83bf903853db3af1a657390b"
-      },
-      "advanced": [
-        "neon-engine"
-      ],
-      "errors": [],
-      "retries": 0
-    },
-    {
-      "id": "e01c56dc2e63",
-      "at": "2026-11-02T16:49:40Z",
-      "workflow": "repo-learning",
-      "outcome": "ok",
-      "note": "weekly lessons from the record: 1 runs, 63 in the harvest queue; detectors, the harvest queue, and work that repeats",
-      "files": {},
-      "advanced": [],
-      "errors": [],
-      "retries": 0
-    },
-    {
       "id": "a71e4c9b0d32",
       "at": "2026-11-02T19:00:00Z",
       "workflow": "forge-cycle",
@@ -731,6 +705,32 @@
         "re-run 403 (Actions:write)"
       ],
       "retries": "0"
+    },
+    {
+      "id": "26064a0adffe",
+      "at": "2026-12-02T04:03:46Z",
+      "workflow": "code-compression",
+      "outcome": "ok",
+      "note": "size report: 27 pages, 1901 KB raw, 424 KB gzip, 2 over budget",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "04ed96502375",
+      "at": "2026-12-02T12:58:34Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "build: none (Rule 0, no new spec'd work). refresh: 4 modes, DEGRADED [] each; dispatch refused 403 (no Actions:write). health: 147 repos measured, 8 red, 2 newly named.",
+      "files": {},
+      "advanced": [
+        "WORKLIST row 2: app-builder #25 drsoam 1 MB raw fallback (7/7 new tests, 43/43 suite, 4 mutations red)"
+      ],
+      "errors": [
+        "0"
+      ],
+      "retries": 0
     }
   ],
   "lost_lines": []
