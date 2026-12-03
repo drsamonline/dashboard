@@ -1,6 +1,23 @@
 {
- "generated": "2026-10-23",
- "total": 153,
+ "generated": "2026-11-26",
+ "total": 152,
+ "source": "https://github.com/drsamonline/forge/blob/main/QUEUE/PLAN.json",
+ "delivery": {
+  "ideas_total": 152,
+  "delivered": 152,
+  "remaining": 0,
+  "built_as_apps": 37,
+  "merged_into_those_apps": 56,
+  "absorbed_into_existing_apps": 40,
+  "live_as_own_repo": 14,
+  "as_utilities": 4,
+  "duplicate_specs": 1,
+  "specs_archived": 116,
+  "queue_remaining": 0,
+  "plan_generated": "2026-11-26",
+  "source": "https://github.com/drsamonline/forge/blob/main/QUEUE/PLAN.json",
+  "definition": "an idea is delivered when it is built as its own app, built into another app, shipped inside an existing product, shipped as a utility in the toolboxes, or folded as a duplicate - the queue's own accounting, not a name match"
+ },
  "apps": [
   {
    "n": 1,
@@ -8,7 +25,9 @@
    "slug": "bureaucrat",
    "category": "AI-backed (BYO key)",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-paperwork"
   },
   {
    "n": 2,
@@ -16,7 +35,9 @@
    "slug": "codex",
    "category": "AI-backed (BYO key)",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-study"
   },
   {
    "n": 3,
@@ -24,7 +45,9 @@
    "slug": "griot",
    "category": "AI-backed (BYO key)",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-voice"
   },
   {
    "n": 4,
@@ -32,7 +55,10 @@
    "slug": "mimic",
    "category": "AI-backed (BYO key)",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-voice",
+   "why": "built into Voice"
   },
   {
    "n": 5,
@@ -40,7 +66,10 @@
    "slug": "palate",
    "category": "AI-backed (BYO key)",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-pantry",
+   "why": "built into Pantry"
   },
   {
    "n": 6,
@@ -48,7 +77,9 @@
    "slug": "rehearsal",
    "category": "AI-backed (BYO key)",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-argue"
   },
   {
    "n": 7,
@@ -56,7 +87,10 @@
    "slug": "socratic",
    "category": "AI-backed (BYO key)",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-study",
+   "why": "built into Study"
   },
   {
    "n": 8,
@@ -64,7 +98,10 @@
    "slug": "steelman",
    "category": "AI-backed (BYO key)",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-argue",
+   "why": "built into Argue"
   },
   {
    "n": 9,
@@ -72,7 +109,10 @@
    "slug": "undertow",
    "category": "AI-backed (BYO key)",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "absorbed",
+   "into": "conqueror-os",
+   "why": "a journal that mirrors your thinking is the review half of the built reflection workspace"
   },
   {
    "n": 10,
@@ -80,7 +120,10 @@
    "slug": "clip-stack",
    "category": "Apps that shorten work time",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "app-clip-loom",
+   "why": "Clip Loom is the clipboard-programs app; a paste-stack is one more program in it"
   },
   {
    "n": 11,
@@ -88,7 +131,9 @@
    "slug": "doc-diff",
    "category": "Apps that shorten work time",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-doc-diff"
   },
   {
    "n": 12,
@@ -96,7 +141,10 @@
    "slug": "form-filler",
    "category": "Apps that shorten work time",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-paperwork",
+   "why": "built into Paperwork"
   },
   {
    "n": 13,
@@ -104,7 +152,9 @@
    "slug": "mailmerge",
    "category": "Apps that shorten work time",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-mail-merge"
   },
   {
    "n": 14,
@@ -112,7 +162,10 @@
    "slug": "report-assembler",
    "category": "Apps that shorten work time",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-mail-merge",
+   "why": "built into Mail Merge"
   },
   {
    "n": 15,
@@ -120,7 +173,10 @@
    "slug": "kundli",
    "category": "Astrology & occult apps",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "holistic",
+   "why": "holistic already ships astrology, lunar phase, I Ching, 78 tarot cards, runes, numerology and biorhythm — a Vedic chart with dasha is one more tradition in the same shell"
   },
   {
    "n": 16,
@@ -128,7 +184,10 @@
    "slug": "moonphase",
    "category": "Astrology & occult apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "app-panchang",
+   "why": "panchang is a daily almanac with tithi, nakshatra, festivals and rahu-kaal; a month calendar with notes on days that matter is a view, not an app"
   },
   {
    "n": 17,
@@ -136,7 +195,9 @@
    "slug": "panchang",
    "category": "Astrology & occult apps",
    "tier": "Mythic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "shipped-repo",
+   "into": "app-panchang"
   },
   {
    "n": 18,
@@ -144,7 +205,10 @@
    "slug": "runes",
    "category": "Astrology & occult apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "holistic",
+   "why": "runes are already in holistic, sources and all"
   },
   {
    "n": 19,
@@ -152,7 +216,10 @@
    "slug": "tarot-ledger",
    "category": "Astrology & occult apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "holistic",
+   "why": "78 tarot cards already ship in holistic; the daily draw + journal is its journal mode"
   },
   {
    "n": 20,
@@ -160,7 +227,9 @@
    "slug": "ember",
    "category": "Calm / serene apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-calm-room"
   },
   {
    "n": 21,
@@ -168,7 +237,10 @@
    "slug": "horizon",
    "category": "Calm / serene apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-calm-room",
+   "why": "built into Calm Room"
   },
   {
    "n": 22,
@@ -176,7 +248,10 @@
    "slug": "rainroom",
    "category": "Calm / serene apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "ambient-sound-studio",
+   "why": "25 synthesised layers, 36 presets, WAV/Opus export — a soundscape you shape is what it is"
   },
   {
    "n": 23,
@@ -184,7 +259,10 @@
    "slug": "zen-garden",
    "category": "Calm / serene apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-calm-room",
+   "why": "built into Calm Room"
   },
   {
    "n": 24,
@@ -192,7 +270,9 @@
    "slug": "belief-lab",
    "category": "Conspiracy-theory & media-literacy apps (framed responsibly)",
    "tier": "Legendary",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-belief"
   },
   {
    "n": 25,
@@ -200,7 +280,10 @@
    "slug": "primary-source",
    "category": "Conspiracy-theory & media-literacy apps (framed responsibly)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "corpus-extendum",
+   "why": "an archive of primary documents is the same reader and the same shelving"
   },
   {
    "n": 26,
@@ -208,7 +291,9 @@
    "slug": "provenance",
    "category": "Conspiracy-theory & media-literacy apps (framed responsibly)",
    "tier": "Mythic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-claim"
   },
   {
    "n": 27,
@@ -216,7 +301,10 @@
    "slug": "red-flag",
    "category": "Conspiracy-theory & media-literacy apps (framed responsibly)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-claim",
+   "why": "built into Claim"
   },
   {
    "n": 28,
@@ -224,7 +312,10 @@
    "slug": "rumor-map",
    "category": "Conspiracy-theory & media-literacy apps (framed responsibly)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-belief",
+   "why": "built into Belief"
   },
   {
    "n": 29,
@@ -232,7 +323,10 @@
    "slug": "fuel-log",
    "category": "Daily-use apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-ledger",
+   "why": "built into Ledger"
   },
   {
    "n": 30,
@@ -240,7 +334,10 @@
    "slug": "handoff",
    "category": "Daily-use apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-carrier",
+   "why": "built into Carrier"
   },
   {
    "n": 31,
@@ -248,7 +345,9 @@
    "slug": "larder",
    "category": "Daily-use apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-pantry"
   },
   {
    "n": 32,
@@ -256,7 +355,9 @@
    "slug": "today-card",
    "category": "Daily-use apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "shipped-repo",
+   "into": "today-card"
   },
   {
    "n": 33,
@@ -264,7 +365,10 @@
    "slug": "where-s-my",
    "category": "Daily-use apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-memory",
+   "why": "built into Memory"
   },
   {
    "n": 34,
@@ -272,7 +376,10 @@
    "slug": "grimoire",
    "category": "Esoteric-knowledge apps",
    "tier": "Legendary",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "corpus-extendum",
+   "why": "the public-domain library already shelves and reads out-of-copyright books; an esoteric corpus with sources is a shelf in it"
   },
   {
    "n": 35,
@@ -280,7 +387,10 @@
    "slug": "mantra",
    "category": "Esoteric-knowledge apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-esoteric",
+   "why": "built into Esoteric"
   },
   {
    "n": 36,
@@ -288,7 +398,10 @@
    "slug": "sacred-geometry",
    "category": "Esoteric-knowledge apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-esoteric",
+   "why": "built into Esoteric"
   },
   {
    "n": 37,
@@ -296,7 +409,9 @@
    "slug": "symbology",
    "category": "Esoteric-knowledge apps",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-esoteric"
   },
   {
    "n": 38,
@@ -304,7 +419,10 @@
    "slug": "tree-of-life",
    "category": "Esoteric-knowledge apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-esoteric",
+   "why": "built into Esoteric"
   },
   {
    "n": 39,
@@ -312,7 +430,9 @@
    "slug": "accent-oracle",
    "category": "Fun apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "shipped-repo",
+   "into": "accent-oracle"
   },
   {
    "n": 40,
@@ -320,7 +440,9 @@
    "slug": "compliment-machine",
    "category": "Fun apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-oracle"
   },
   {
    "n": 41,
@@ -328,7 +450,10 @@
    "slug": "dice-of-chaos",
    "category": "Fun apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "utility",
+   "into": "TTB / TOOLWORKS / kitbox",
+   "why": "roll with the odds shown — a toy, not a product"
   },
   {
    "n": 42,
@@ -336,7 +461,10 @@
    "slug": "portrait-oracle",
    "category": "Fun apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-oracle",
+   "why": "built into Oracle"
   },
   {
    "n": 43,
@@ -344,7 +472,10 @@
    "slug": "time-machine",
    "category": "Fun apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-memory",
+   "why": "built into Memory"
   },
   {
    "n": 44,
@@ -352,7 +483,10 @@
    "slug": "dungeon-of-one",
    "category": "Game ideas",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "aethelgard-rpg-engine",
+   "why": "a seeded, reproducible solo run is a game on the built RPG engine"
   },
   {
    "n": 45,
@@ -360,7 +494,10 @@
    "slug": "hex",
    "category": "Game ideas",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-rally",
+   "why": "built into Rally"
   },
   {
    "n": 46,
@@ -368,7 +505,10 @@
    "slug": "idle-empire",
    "category": "Game ideas",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "idle-city-ages-of-growth",
+   "why": "the built idle builder already exposes growth rate, next milestone and an offline economy"
   },
   {
    "n": 47,
@@ -376,7 +516,9 @@
    "slug": "memory-palace",
    "category": "Game ideas",
    "tier": "Legendary",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-memory-palace"
   },
   {
    "n": 48,
@@ -384,7 +526,10 @@
    "slug": "nightfall",
    "category": "Game ideas",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "app-story-engine",
+   "why": "Story Engine already runs a book with choices, carried state and a trail; a horror story is content"
   },
   {
    "n": 49,
@@ -392,7 +537,10 @@
    "slug": "thread",
    "category": "Game ideas",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "app-story-engine",
+   "why": "a chain of linked entries is Story Engine’s data model — Thread is its authoring mode (weakest call in this section)"
   },
   {
    "n": 50,
@@ -400,7 +548,9 @@
    "slug": "ambient-memory",
    "category": "Innovative apps (novel mechanics)",
    "tier": "Mythic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-memory"
   },
   {
    "n": 51,
@@ -408,7 +558,10 @@
    "slug": "counterfactual",
    "category": "Innovative apps (novel mechanics)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "DayDoc",
+   "why": "a what-if branch over a logged decision belongs to the app that owns the decision"
   },
   {
    "n": 52,
@@ -416,7 +569,10 @@
    "slug": "decision-journal",
    "category": "Innovative apps (novel mechanics)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "DayDoc",
+   "why": "DayDoc is decision-first office notes: DR-NNNN, lifecycle, supersession chain. A decision with a predicted outcome and a later score is its lifecycle"
   },
   {
    "n": 53,
@@ -424,7 +580,10 @@
    "slug": "friction",
    "category": "Innovative apps (novel mechanics)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-attention",
+   "why": "built into Attention"
   },
   {
    "n": 54,
@@ -432,7 +591,10 @@
    "slug": "peripheral-vision",
    "category": "Innovative apps (novel mechanics)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "Cobble",
+   "why": "Cobble is exactly this: \"a private city built from the small things you notice\" — save the ordinary moment, see it again later"
   },
   {
    "n": 55,
@@ -440,7 +602,9 @@
    "slug": "beacon",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-nearby"
   },
   {
    "n": 56,
@@ -448,7 +612,10 @@
    "slug": "blackboard",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "absorbed",
+   "into": "chalk-lan",
+   "why": "chalk-lan is the shared board; the classroom shell (host, join by QR, activities) is a mode over it, not a second board"
   },
   {
    "n": 57,
@@ -456,7 +623,9 @@
    "slug": "canteen",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "shipped-repo",
+   "into": "canteen-lan"
   },
   {
    "n": 58,
@@ -464,7 +633,9 @@
    "slug": "chalk",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "shipped-repo",
+   "into": "chalk-lan"
   },
   {
    "n": 59,
@@ -472,7 +643,10 @@
    "slug": "choir",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-rally",
+   "why": "built into Rally"
   },
   {
    "n": 60,
@@ -480,7 +654,10 @@
    "slug": "dropzone",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-carrier",
+   "why": "built into Carrier"
   },
   {
    "n": 61,
@@ -488,7 +665,9 @@
    "slug": "hearth",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-hearth"
   },
   {
    "n": 62,
@@ -496,7 +675,9 @@
    "slug": "lantern",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "shipped-repo",
+   "into": "app-lantern"
   },
   {
    "n": 63,
@@ -504,7 +685,9 @@
    "slug": "rally",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-rally"
   },
   {
    "n": 64,
@@ -512,7 +695,9 @@
    "slug": "semaphore",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-semaphore"
   },
   {
    "n": 65,
@@ -520,7 +705,10 @@
    "slug": "vault",
    "category": "LAN / local-network",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-carrier",
+   "why": "built into Carrier"
   },
   {
    "n": 66,
@@ -528,7 +716,10 @@
    "slug": "family-medicine",
    "category": "Life-management apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-nest",
+   "why": "built into Nest"
   },
   {
    "n": 67,
@@ -536,7 +727,9 @@
    "slug": "nest",
    "category": "Life-management apps",
    "tier": "Legendary",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-nest"
   },
   {
    "n": 68,
@@ -544,7 +737,10 @@
    "slug": "paper-trail",
    "category": "Life-management apps",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-nest",
+   "why": "built into Nest"
   },
   {
    "n": 69,
@@ -552,7 +748,10 @@
    "slug": "subscriptions",
    "category": "Life-management apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-ledger",
+   "why": "built into Ledger"
   },
   {
    "n": 70,
@@ -560,7 +759,10 @@
    "slug": "wardrobe",
    "category": "Life-management apps",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-nest",
+   "why": "built into Nest"
   },
   {
    "n": 71,
@@ -568,7 +770,9 @@
    "slug": "nightwatch",
    "category": "Mental-health apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-open-when-bad"
   },
   {
    "n": 72,
@@ -576,7 +780,10 @@
    "slug": "panic-harbor",
    "category": "Mental-health apps",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-open-when-bad",
+   "why": "built into Open-When-Bad"
   },
   {
    "n": 73,
@@ -584,7 +791,10 @@
    "slug": "sleep-ledger",
    "category": "Mental-health apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-mind-kit",
+   "why": "built into Mind Kit"
   },
   {
    "n": 74,
@@ -592,7 +802,10 @@
    "slug": "tether",
    "category": "Mental-health apps",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-mind-kit",
+   "why": "built into Mind Kit"
   },
   {
    "n": 75,
@@ -600,7 +813,9 @@
    "slug": "worry-window",
    "category": "Mental-health apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-mind-kit"
   },
   {
    "n": 76,
@@ -608,7 +823,10 @@
    "slug": "desk-booking",
    "category": "Office apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "HMS",
+   "why": "desk and room booking over the office network is HMS"
   },
   {
    "n": 77,
@@ -616,7 +834,10 @@
    "slug": "expense-snap",
    "category": "Office apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "smartbill-app",
+   "why": "smartbill-app is GST billing and invoicing; receipts → expense report is the same money engine"
   },
   {
    "n": 78,
@@ -624,7 +845,9 @@
    "slug": "minutes",
    "category": "Office apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-minutes"
   },
   {
    "n": 79,
@@ -632,7 +855,9 @@
    "slug": "shift",
    "category": "Office apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-rota"
   },
   {
    "n": 80,
@@ -640,7 +865,10 @@
    "slug": "visitor",
    "category": "Office apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "HMS",
+   "why": "a front-desk visitor log and badge flow is HMS"
   },
   {
    "n": 81,
@@ -648,7 +876,10 @@
    "slug": "antiphon",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-rally",
+   "why": "built into Rally"
   },
   {
    "n": 82,
@@ -656,7 +887,9 @@
    "slug": "aviary",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-field-kit"
   },
   {
    "n": 83,
@@ -664,7 +897,9 @@
    "slug": "babel",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-babel"
   },
   {
    "n": 84,
@@ -672,7 +907,10 @@
    "slug": "cairn",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-nearby",
+   "why": "built into Nearby"
   },
   {
    "n": 85,
@@ -680,7 +918,10 @@
    "slug": "chronofuge",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "absorbed",
+   "into": "planner-pro",
+   "why": "sorting tasks by urgency, momentum and energy cost is a planner view"
   },
   {
    "n": 86,
@@ -688,7 +929,10 @@
    "slug": "fermata",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "absorbed",
+   "into": "neonboom",
+   "why": "neonboom is the beat workstation with a pad grid; a gesture that quantises to rhythm and pitch is another input to it (musicgen is the alternative)"
   },
   {
    "n": 87,
@@ -696,7 +940,10 @@
    "slug": "herbarium",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-field-kit",
+   "why": "built into Field Kit"
   },
   {
    "n": 88,
@@ -704,7 +951,9 @@
    "slug": "jacquard",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "shipped-repo",
+   "into": "app-jacquard"
   },
   {
    "n": 89,
@@ -712,7 +961,10 @@
    "slug": "kiln",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "merged",
+   "into": "app-decay",
+   "why": "built into Decay"
   },
   {
    "n": 90,
@@ -720,7 +972,9 @@
    "slug": "ledger",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-ledger"
   },
   {
    "n": 91,
@@ -728,7 +982,10 @@
    "slug": "marginalia",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "absorbed",
+   "into": "corpus-extendum",
+   "why": "annotation packs over public-domain text is a reader feature (book-kit), not an app"
   },
   {
    "n": 92,
@@ -736,7 +993,9 @@
    "slug": "mycelium",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-decay"
   },
   {
    "n": 93,
@@ -744,7 +1003,9 @@
    "slug": "palimpsest",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-palimpsest"
   },
   {
    "n": 94,
@@ -752,7 +1013,9 @@
    "slug": "quorum",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-quorum"
   },
   {
    "n": 95,
@@ -760,7 +1023,9 @@
    "slug": "stethoscope",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-stethoscope"
   },
   {
    "n": 96,
@@ -768,7 +1033,9 @@
    "slug": "sundial",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-sundial"
   },
   {
    "n": 97,
@@ -776,7 +1043,9 @@
    "slug": "symbiote",
    "category": "Offline-first",
    "tier": "—",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "built-app",
+   "into": "app-symbiote"
   },
   {
    "n": 98,
@@ -784,7 +1053,10 @@
    "slug": "barter",
    "category": "Other ideas worth keeping",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-nearby",
+   "why": "built into Nearby"
   },
   {
    "n": 99,
@@ -792,7 +1064,10 @@
    "slug": "beam",
    "category": "Other ideas worth keeping",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-carrier",
+   "why": "built into Carrier"
   },
   {
    "n": 100,
@@ -800,7 +1075,9 @@
    "slug": "carrier",
    "category": "Other ideas worth keeping",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-carrier"
   },
   {
    "n": 101,
@@ -808,7 +1085,10 @@
    "slug": "chirp-key",
    "category": "Other ideas worth keeping",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-carrier",
+   "why": "built into Carrier"
   },
   {
    "n": 102,
@@ -816,7 +1096,10 @@
    "slug": "constellation",
    "category": "Other ideas worth keeping",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-field-kit",
+   "why": "built into Field Kit"
   },
   {
    "n": 103,
@@ -824,7 +1107,10 @@
    "slug": "hush",
    "category": "Other ideas worth keeping",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-carrier",
+   "why": "built into Carrier"
   },
   {
    "n": 104,
@@ -832,7 +1118,10 @@
    "slug": "last-letter",
    "category": "Other ideas worth keeping",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "seance",
+   "why": "release-on-condition is the same engine as open-once"
   },
   {
    "n": 105,
@@ -840,7 +1129,10 @@
    "slug": "prism",
    "category": "Other ideas worth keeping",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-carrier",
+   "why": "built into Carrier"
   },
   {
    "n": 106,
@@ -848,7 +1140,9 @@
    "slug": "repair",
    "category": "Other ideas worth keeping",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-repair"
   },
   {
    "n": 107,
@@ -856,7 +1150,10 @@
    "slug": "sonar-drop",
    "category": "Other ideas worth keeping",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-carrier",
+   "why": "built into Carrier"
   },
   {
    "n": 108,
@@ -864,7 +1161,10 @@
    "slug": "sound-map",
    "category": "Other ideas worth keeping",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-field-kit",
+   "why": "built into Field Kit"
   },
   {
    "n": 109,
@@ -872,7 +1172,10 @@
    "slug": "tap",
    "category": "Other ideas worth keeping",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-carrier",
+   "why": "built into Carrier"
   },
   {
    "n": 110,
@@ -880,7 +1183,10 @@
    "slug": "time-capsule",
    "category": "Other ideas worth keeping",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "seance",
+   "why": "seance is \"sealed notes, opened once\"; a date is just another release condition"
   },
   {
    "n": 111,
@@ -888,7 +1194,10 @@
    "slug": "batch",
    "category": "Productivity apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "planner-pro",
+   "why": "grouping tasks by context and showing one context at a time is a planner view"
   },
   {
    "n": 112,
@@ -896,7 +1205,10 @@
    "slug": "context-switch-guard",
    "category": "Productivity apps",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-attention",
+   "why": "built into Attention"
   },
   {
    "n": 113,
@@ -904,7 +1216,10 @@
    "slug": "deadline-dial",
    "category": "Productivity apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "planner-pro",
+   "why": "the planner already lays out day/week/month/year; reverse-planning is how it fills the days"
   },
   {
    "n": 114,
@@ -912,7 +1227,9 @@
    "slug": "focus-ledger",
    "category": "Productivity apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-attention"
   },
   {
    "n": 115,
@@ -920,7 +1237,10 @@
    "slug": "inbox-coach",
    "category": "Productivity apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-attention",
+   "why": "built into Attention"
   },
   {
    "n": 116,
@@ -928,7 +1248,10 @@
    "slug": "meeting-autopsy",
    "category": "Productivity apps",
    "tier": "Legendary",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-minutes",
+   "why": "built into Minutes"
   },
   {
    "n": 117,
@@ -936,7 +1259,10 @@
    "slug": "reading-digest",
    "category": "Productivity apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "corpus-extendum",
+   "why": "keep what you read and resurface it by context is the library’s shelf plus a resurfacing view"
   },
   {
    "n": 118,
@@ -944,7 +1270,10 @@
    "slug": "standup",
    "category": "Productivity apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-minutes",
+   "why": "built into Minutes"
   },
   {
    "n": 119,
@@ -952,7 +1281,10 @@
    "slug": "two-minute",
    "category": "Productivity apps",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "absorbed",
+   "into": "planner-pro",
+   "why": "a sub-two-minute filter over the planner’s task list"
   },
   {
    "n": 120,
@@ -960,7 +1292,10 @@
    "slug": "blind-rank",
    "category": "Viral apps (built to be shared)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-rally",
+   "why": "built into Rally"
   },
   {
    "n": 121,
@@ -968,7 +1303,9 @@
    "slug": "daily-doodle",
    "category": "Viral apps (built to be shared)",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-daily-doodle"
   },
   {
    "n": 122,
@@ -976,7 +1313,10 @@
    "slug": "hotseat",
    "category": "Viral apps (built to be shared)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-rally",
+   "why": "built into Rally"
   },
   {
    "n": 123,
@@ -984,7 +1324,10 @@
    "slug": "same-picture",
    "category": "Viral apps (built to be shared)",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-rally",
+   "why": "built into Rally"
   },
   {
    "n": 124,
@@ -992,7 +1335,10 @@
    "slug": "screenshot-sleuth",
    "category": "Viral apps (built to be shared)",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-claim",
+   "why": "built into Claim"
   },
   {
    "n": 125,
@@ -1000,7 +1346,10 @@
    "slug": "beacon-watcher",
    "category": "Web search & scrape (one defined job)",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-monitor",
+   "why": "built into Monitor"
   },
   {
    "n": 126,
@@ -1008,7 +1357,10 @@
    "slug": "harvest",
    "category": "Web search & scrape (one defined job)",
    "tier": "Rare",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "merged",
+   "into": "app-monitor",
+   "why": "built into Monitor"
   },
   {
    "n": 127,
@@ -1016,7 +1368,9 @@
    "slug": "trawler",
    "category": "Web search & scrape (one defined job)",
    "tier": "Epic",
-   "origin": "categorized"
+   "origin": "categorized",
+   "state": "built-app",
+   "into": "app-monitor"
   },
   {
    "n": 128,
@@ -1024,7 +1378,9 @@
    "slug": "encrypted-case-log",
    "category": "Offline-first",
    "tier": "Epic",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "shipped-repo",
+   "into": "app-encrypted-case-log"
   },
   {
    "n": 129,
@@ -1032,7 +1388,9 @@
    "slug": "thermals",
    "category": "Offline-first",
    "tier": "Epic",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "shipped-repo",
+   "into": "app-thermals"
   },
   {
    "n": 130,
@@ -1040,7 +1398,10 @@
    "slug": "poet-s-studio",
    "category": "Offline-first",
    "tier": "Rare",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "duplicate",
+   "into": "app-poets-studio",
+   "why": "the app is live; this file duplicates it"
   },
   {
    "n": 131,
@@ -1048,7 +1409,9 @@
    "slug": "image-toolkit",
    "category": "Offline-first",
    "tier": "Epic",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "shipped-repo",
+   "into": "app-image-toolkit"
   },
   {
    "n": 132,
@@ -1056,15 +1419,9 @@
    "slug": "organon-reader",
    "category": "Offline-first",
    "tier": "Rare",
-   "origin": "prompts"
-  },
-  {
-   "n": 133,
-   "name": "Indian Nutrition Tracker",
-   "slug": "indian-nutrition-tracker",
-   "category": "Offline-first",
-   "tier": "Epic",
-   "origin": "prompts"
+   "origin": "prompts",
+   "state": "shipped-repo",
+   "into": "app-organon-reader"
   },
   {
    "n": 134,
@@ -1072,8 +1429,9 @@
    "slug": "endpoints",
    "category": "Offline-first",
    "tier": "Rare",
-   "pitch": "Find the right free API for a job - searchable, with the auth type, the limits and a working example.",
-   "origin": "queue"
+   "origin": "queue",
+   "state": "shipped-repo",
+   "into": "app-endpoints"
   },
   {
    "n": 135,
@@ -1081,8 +1439,10 @@
    "slug": "pull-the-plug",
    "category": "Offline-first",
    "tier": "Rare",
-   "pitch": "A demo mode that proves an app still works with the network off, and records the proof.",
-   "origin": "queue"
+   "origin": "queue",
+   "state": "absorbed",
+   "into": "forge tooling",
+   "why": "not an app: proving an app works with the network off is a test harness. The visitor-facing version is backlog item idea-offline-demo, already DONE"
   },
   {
    "n": 136,
@@ -1090,8 +1450,9 @@
    "slug": "story-engine",
    "category": "Fun apps",
    "tier": "Epic",
-   "pitch": "A book the reader moves through: choices, carried state, and a map of where they have been.",
-   "origin": "queue"
+   "origin": "queue",
+   "state": "shipped-repo",
+   "into": "app-story-engine"
   },
   {
    "n": 137,
@@ -1099,8 +1460,10 @@
    "slug": "chart-bench",
    "category": "Offline-first",
    "tier": "Rare",
-   "pitch": "Paste a table, get a chart; export PNG or SVG; no account, no upload.",
-   "origin": "new"
+   "origin": "new",
+   "state": "utility",
+   "into": "TTB / TOOLWORKS / kitbox",
+   "why": "paste a table, get a chart, export PNG/SVG — a screen of code, and three toolboxes already exist to hold it (591 / 969 / 493 tools)"
   },
   {
    "n": 138,
@@ -1108,8 +1471,10 @@
    "slug": "palette-doctor",
    "category": "Offline-first",
    "tier": "Rare",
-   "pitch": "Build a palette, check every pair for contrast, and export CSS tokens.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "mood-mixer",
+   "why": "mood-mixer builds palettes, checks WCAG contrast and exports CSS/JSON tokens"
   },
   {
    "n": 139,
@@ -1117,8 +1482,10 @@
    "slug": "diff-bench",
    "category": "Apps that shorten work time",
    "tier": "Rare",
-   "pitch": "Compare two texts clause by clause and export exactly what changed.",
-   "origin": "new"
+   "origin": "new",
+   "state": "merged",
+   "into": "app-doc-diff",
+   "why": "built into Doc Diff"
   },
   {
    "n": 140,
@@ -1126,8 +1493,10 @@
    "slug": "cron-desk",
    "category": "Offline-first",
    "tier": "Rare",
-   "pitch": "Write a cron, see the next ten runs in your own timezone.",
-   "origin": "new"
+   "origin": "new",
+   "state": "utility",
+   "into": "TTB / TOOLWORKS / kitbox",
+   "why": "the next ten cron runs in your timezone — one screen, no state"
   },
   {
    "n": 141,
@@ -1135,8 +1504,10 @@
    "slug": "regex-bench",
    "category": "Offline-first",
    "tier": "Rare",
-   "pitch": "Test a pattern against text, with a plain-English line per group.",
-   "origin": "new"
+   "origin": "new",
+   "state": "utility",
+   "into": "TTB / TOOLWORKS / kitbox",
+   "why": "a regex tester with a plain-English line per group"
   },
   {
    "n": 142,
@@ -1144,8 +1515,9 @@
    "slug": "base-bench",
    "category": "Offline-first",
    "tier": "Rare",
-   "pitch": "Every number base, unit and timezone conversion on one page.",
-   "origin": "new"
+   "origin": "new",
+   "state": "shipped-repo",
+   "into": "base-bench"
   },
   {
    "n": 143,
@@ -1153,8 +1525,10 @@
    "slug": "shift-ledger",
    "category": "Life-management apps",
    "tier": "Epic",
-   "pitch": "Rotating shift rosters with pay, overtime and rest-day rules.",
-   "origin": "new"
+   "origin": "new",
+   "state": "merged",
+   "into": "app-rota",
+   "why": "built into Rota"
   },
   {
    "n": 144,
@@ -1162,8 +1536,10 @@
    "slug": "dose-card",
    "category": "Offline-first",
    "tier": "Epic",
-   "pitch": "Weight- and BSA-based dosing with the unit shown at every step, and a printable card.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "bmi-bmr-tdee-macros-fluid-calculator",
+   "why": "the built clinical calculator already shows every formula and unit; weight/BSA dosing is one more calculator"
   },
   {
    "n": 145,
@@ -1171,8 +1547,10 @@
    "slug": "growth-chart",
    "category": "Offline-first",
    "tier": "Epic",
-   "pitch": "Plot a child's height and weight against WHO and ICMR centiles, offline.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "gentle-pediatrics-companion",
+   "why": "the built paediatric companion is the child-health shell; centile plotting is a chart inside it"
   },
   {
    "n": 146,
@@ -1180,8 +1558,10 @@
    "slug": "vaccine-schedule",
    "category": "Offline-first",
    "tier": "Epic",
-   "pitch": "The Indian immunisation schedule by age, with a printable reminder card.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "gentle-pediatrics-companion",
+   "why": "an age-based schedule is reference content in the same child-health app"
   },
   {
    "n": 147,
@@ -1189,8 +1569,10 @@
    "slug": "prescription-pad",
    "category": "Office apps",
    "tier": "Epic",
-   "pitch": "A printable prescription with your letterhead and favourites, and no cloud.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "app-opd-register",
+   "why": "the register already prints; a prescription with letterhead and favourites is its output"
   },
   {
    "n": 148,
@@ -1198,8 +1580,10 @@
    "slug": "referral-note",
    "category": "Office apps",
    "tier": "Rare",
-   "pitch": "A one-page referral letter built from a case, with the history attached.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "app-opd-register",
+   "why": "a referral letter built from a case belongs to the case/register app"
   },
   {
    "n": 149,
@@ -1207,8 +1591,10 @@
    "slug": "stock-card",
    "category": "Offline-first",
    "tier": "Rare",
-   "pitch": "Clinic inventory with expiry, reorder levels and a printable count sheet.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "HMS",
+   "why": "clinic inventory with reorder levels belongs to the clinic system"
   },
   {
    "n": 150,
@@ -1216,8 +1602,10 @@
    "slug": "attendance-sheet",
    "category": "Office apps",
    "tier": "Rare",
-   "pitch": "A LAN attendance register for a class or a clinic, with no server.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "HMS",
+   "why": "a register taken on one device that syncs locally is HMS’s attendance module (Blackboard for a classroom)"
   },
   {
    "n": 151,
@@ -1225,8 +1613,10 @@
    "slug": "fee-ledger",
    "category": "Office apps",
    "tier": "Rare",
-   "pitch": "Fees, receipts and dues for a small practice, with a printable statement.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "HMS",
+   "why": "HMS is the clinic/hospital system with a server-owned database — patient dues, receipts and statements are its billing module"
   },
   {
    "n": 152,
@@ -1234,8 +1624,10 @@
    "slug": "rota-planner",
    "category": "Life-management apps",
    "tier": "Rare",
-   "pitch": "Build a duty rota for a team, catch the clashes, print it.",
-   "origin": "new"
+   "origin": "new",
+   "state": "merged",
+   "into": "app-rota",
+   "why": "built into Rota"
   },
   {
    "n": 153,
@@ -1243,8 +1635,10 @@
    "slug": "consent-book",
    "category": "Offline-first",
    "tier": "Epic",
-   "pitch": "Procedure consent templates with a signature pad, encrypted at rest.",
-   "origin": "new"
+   "origin": "new",
+   "state": "absorbed",
+   "into": "app-encrypted-case-log",
+   "why": "consent is per-procedure and must be encrypted at rest — the encrypted case record is where it belongs (opd-register is the alternative if it stays a form)"
   }
  ]
 }

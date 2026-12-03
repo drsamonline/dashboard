@@ -167,8 +167,8 @@ footer{max-width:1320px;margin:0 auto;padding:14px 12px 30px;color:var(--mut);fo
   </div>
   </div></details>
 
-  <div class="sec">Ideas matched vs planned</div>
-<details class="box"><summary>Ideas matched vs planned</summary><div class="body">
+  <div class="sec">Ideas delivered vs planned</div>
+<details class="box"><summary>Ideas delivered vs planned</summary><div class="body">
   <div class="panel" id="planPanel"><p class="mut" style="margin:0">Loading…</p></div>
 </div></details>
   <div class="sec">Community</div>
@@ -316,16 +316,26 @@ fetch("data.json",{cache:"no-store"}).then(function(r){return r.json()}).then(fu
 
   var pl=d.plan||null;
   if(pl&&pl.planned){
-    var pp=Math.max(2,Math.round((pl.built||0)/(pl.planned||1)*100));
-    $("planPanel").innerHTML='<div class="barrow"><span>of the plan matched to a live repo</span><span class="track"><span class="fill" data-w="'+pp+'" style="background:linear-gradient(90deg,#8b5cf6,#22d3ee)"></span></span><span class="num">'+(pl.built||0)+'/'+pl.planned+'</span></div>'
+    // Delivered, not name-matched. The old panel measured the overlap between the
+    // idea list and repository names, so every idea that was built INTO another app,
+    // shipped inside an existing product, or folded as a duplicate read as unbuilt.
+    var dv=(pl.delivered!=null?pl.delivered:(pl.built||0));
+    var pp=Math.max(2,Math.round(dv/(pl.planned||1)*100));
+    var br=[];
+    if(pl.built_as_apps!=null)br.push('<b>'+pl.built_as_apps+'</b> became their own app, absorbing <b>'+(pl.merged_into_those_apps||0)+'</b> more');
+    if(pl.absorbed_into_existing_apps!=null)br.push('<b>'+pl.absorbed_into_existing_apps+'</b> shipped inside an existing product');
+    if(pl.live_as_own_repo!=null)br.push('<b>'+pl.live_as_own_repo+'</b> were already live as their own repo');
+    if(pl.as_utilities!=null)br.push('<b>'+pl.as_utilities+'</b> shipped as utilities in the toolboxes');
+    if(pl.duplicate_specs)br.push('<b>'+pl.duplicate_specs+'</b> folded as a duplicate');
+    $("planPanel").innerHTML='<div class="barrow"><span>of the idea plan delivered</span><span class="track"><span class="fill" data-w="'+pp+'" style="background:linear-gradient(90deg,#8b5cf6,#22d3ee)"></span></span><span class="num">'+dv+'/'+pl.planned+'</span></div>'
       +'<div class="kpis" style="margin-top:9px">'
       +'<div class="kpi"><div class="k">Planned ideas</div><div class="v">'+pl.planned+'</div></div>'
-      +'<div class="kpi g"><div class="k">Matched (name)</div><div class="v">'+(pl.built||0)+'</div></div>'
-      +'<div class="kpi a"><div class="k">Unbuilt</div><div class="v">'+(pl.unbuilt||0)+'</div></div>'
+      +'<div class="kpi g"><div class="k">Delivered</div><div class="v">'+dv+'</div></div>'
+      +'<div class="kpi '+(pl.remaining?"a":"g")+'"><div class="k">Remaining</div><div class="v">'+(pl.remaining||0)+'</div></div>'
       +'<div class="kpi b"><div class="k">Live products</div><div class="v">'+(pl.live_products||0)+'</div></div>'
-      +'<div class="kpi"><div class="k">Live, not on the plan</div><div class="v">'+(pl.live_not_planned||0)+'</div></div>'
       +'</div>'
-      +'<p class="mut" style="margin:8px 0 0">The idea list is a <strong>forward plan</strong>; the live products are what exists. They are different populations, so the overlap is shown honestly. This count is a <strong>name match</strong>, not the owner’s definition of built (working release + landing page + live demo), which the registry measures - the two were once read as the same number. Plan snapshot: '+esc(pl.plan_generated||"—")+'. <a href="'+esc(pl.link||"")+'" target="_blank" rel="noopener">plan.json ↗</a></p>';
+      +'<p style="margin:9px 0 0">'+br.join(' · ')+'.</p>'
+      +'<p class="mut" style="margin:8px 0 0">An idea is delivered when it ships anywhere: its own app, inside another app, inside an existing product, or as a utility in the toolboxes. This reads the queue&rsquo;s plan of record, not a name match &mdash; matching names found only <b>'+(pl.name_matched||0)+'</b> of '+pl.planned+' and called every merged idea unbuilt. Plan of record: '+esc(pl.plan_generated||"—")+'. <a href="'+esc(pl.delivery_source||pl.link||"")+'" target="_blank" rel="noopener">QUEUE/PLAN.json ↗</a> · <a href="'+esc(pl.link||"")+'" target="_blank" rel="noopener">plan.json ↗</a></p>';
     animateFills();
   } else {
     $("planPanel").innerHTML='<p class="mut" style="margin:0">Needs BILLING_TOKEN — the plan lives in the private registry.</p>';

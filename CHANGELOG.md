@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.5 — 2026-12-03
+
+- **The ideas card stops calling delivered ideas unbuilt.** It read "Ideas matched / planned —
+  30 / 153" and the panel called the other 123 unbuilt. Nothing on the page knew about an idea that
+  was built *into* another app, shipped inside an existing product, shipped as a utility or folded as
+  a duplicate — none of those has a repository of its own, and the only reconciliation the page had
+  was matching idea slugs against repository names. `forge/QUEUE/PLAN.json` has reported **0
+  remaining** since 2026-11-26: 37 apps built, absorbing 56 more ideas, 40 shipped inside existing
+  products, 14 already live as their own repository, 4 as utilities, 1 folded as a duplicate — 152 of
+  152.
+
+  `plan.json` is rebuilt from that plan of record: one row per idea with the state it reached, plus a
+  `delivery` block. The card now reads **152 / 152 delivered**, the panel shows the breakdown and the
+  queue's own remaining count, and `name_matched` is published as the cross-check it always was
+  rather than as progress. `DATA_CONTRACTS.md` documents the new fields.
+
 ## 1.0.4 — 2026-11-20
 
 - **The site root stops answering 404.** `docs/index.html` is now a redirect to `docs/play/`, and

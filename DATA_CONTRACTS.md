@@ -60,19 +60,31 @@ see"*. That is the honest reading, and the field is shaped to make it say so.
 
 ## Plan and build status
 
+The idea register is `forge/QUEUE/PLAN.json` — the queue's own accounting of every idea on
+`APP_MASTER_LIST.md`: built as its own app, built into another app, already shipped inside an existing
+product, shipped as a utility, or folded as a duplicate. `plan.json` here carries one row per idea with
+the state it reached, plus a `delivery` block. That block is the verdict.
+
 | Field | Meaning |
 |---|---|
-| `plan.planned` | apps in `APP_MASTER_LIST.md` |
-| `plan.built` | apps that meet the **measured** definition: a working app, a working release, a landing page, and a live demo where applicable (F-16) |
-| `plan.unbuilt` | `planned - built` |
+| `plan.planned` | ideas on the master list (152) |
+| `plan.delivered` | ideas that shipped **anywhere** — their own app, inside another app, inside an existing product, as a utility, or folded as a duplicate |
+| `plan.remaining` | `planned - delivered` |
+| `plan.built_as_apps` | ideas that became their own app |
+| `plan.merged_into_those_apps` | ideas built into one of those apps instead of getting a repo |
+| `plan.absorbed_into_existing_apps` | ideas that ship inside a product that already existed |
+| `plan.live_as_own_repo` | ideas that were already live under their own repository |
+| `plan.as_utilities` | ideas that ship as tools in TTB / TOOLWORKS / kitbox |
+| `plan.duplicate_specs` | specs folded into another spec |
+| `plan.queue_remaining` | what `forge/QUEUE/PLAN.json` itself reports as unbuilt |
+| `plan.name_matched` | the **old** measure: a repository whose name matches the idea's slug |
 | `plan.live_products` | products with a live page |
-| `plan.live_not_planned` | live products that are not in the master list |
-| `plan.link` | the machine-readable source, `registry/plan.json` |
+| `plan.live_not_planned` | live products that are not on the idea list at all (products, not unbuilt ideas) |
+| `plan.link` | the machine-readable plan, `plan.json` |
 
-The older definition was **name matching** — a repository whose name resembled a master-list entry. It is
-still published beside the measured one, labelled `name_matched`, and the two numbers are not
-interchangeable. `plan.json`'s `agreement` block compares this file against the registry and records it
-when they differ.
+`name_matched` is a cross-check, never the headline. Reading it as progress is what made the page show
+30 of 153 while the queue had 0 remaining: an idea built *into* another app has no repository of its own,
+so name matching scores it as unbuilt. The two numbers are not interchangeable.
 
 ---
 
