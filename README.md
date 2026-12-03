@@ -1,7 +1,12 @@
 # dashboard — the live status of the drsamonline system
 
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32)](LICENSE)
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="dashboard — Live status of the drsamonline system — the repo fleet, build health, downloads and the store." width="100%">
+</p>
+<!-- visual:end -->
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32)](LICENSE)
 
 ![Screenshot](docs/shot.png)
 A **public** status page for the whole fleet, served from **GitHub Pages** (public
