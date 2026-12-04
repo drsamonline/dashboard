@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.0.6 — 2026-12-04
+
+- **The refresh can publish again: the manifest is re-recorded for the two files the
+  ideas-card fix rewrote.** `72ff95d` (1.0.5) regenerated `data.json` and its served copy
+  `docs/play/data.json` but did not re-record them, so `MANIFEST.json` still named the
+  previous blob (`a3576295` where the committed file is `03a67e1b`). `drsoam.py`'s gate is
+  all-or-nothing: `publish_dashboard()` checks every file it will write before the first
+  write, so one stale entry stopped `history.json`, `forks.json`, `community.json`,
+  `traffic.json` and `data.json` from being written at all — every scheduled run since
+  2026-12-03 died with `DEGRADED` and wrote nothing. Measured before and after with the
+  producer's own gate: `manifest.py check` on the seven dashboard artifacts went from
+  exit 3 (`committed-drift`) to exit 0, and a local `drsoam.py dashboard` went from
+  "nothing was written this run" to writing all five files. No data changed in this
+  commit; it is the manifest baseline only.
+
 ## 1.0.5 — 2026-12-03
 
 - **The ideas card stops calling delivered ideas unbuilt.** It read "Ideas matched / planned —
