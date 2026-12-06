@@ -2,28 +2,6 @@
   "count": 40,
   "runs": [
     {
-      "id": "b7f3c1a9e204",
-      "at": "2026-11-04T12:45:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advance Aethelgard-Engine: the red test was the defect (index.html wiring in an engine-only repo) and the service worker precached 16 files that do not exist here, so addAll rejected and nothing was cached; .md made network-first; test9.js 14 assertions checked to bite; CI green 41830743178. health: audit PR #3 (health.yml's deploy-pages 400 - two publishers, one impossible). refresh BLOCKED: all four refresh workflows are disabled_manually and cannot be dispatched.",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "WORKLIST.md": "forge",
-        "aethelgard": "https://github.com/drsamonline/aethelgard-rpg-engine/commit/51eb4e5",
-        "aethelgard-ci": "https://github.com/drsamonline/aethelgard-rpg-engine/actions/runs/41830743178",
-        "audit-pr": "https://github.com/drsamonline/audit/pull/3"
-      },
-      "advanced": [
-        "Aethelgard-Engine"
-      ],
-      "errors": [
-        "refresh workflows disabled_manually - cannot dispatch"
-      ],
-      "retries": 0
-    },
-    {
       "id": "f18e3f349d8f",
       "at": "2026-11-04T18:45:07Z",
       "workflow": "forge-cycle",
@@ -725,6 +703,27 @@
         },
         "STATE.json": {
           "lines": 995
+        }
+      },
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "91c56f7354b3",
+      "at": "2026-12-06T06:56:19Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced row 3 (CLDR /du, PR #22, 26/26 + five mutations); health repair widgets-kit PR #2 (224/224, CI test PASS); build none (37/37); refresh 4 modes DEGRADED [], nothing published; sweep 28 repos, 3 red",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 743
+        },
+        "STATE.json": {
+          "lines": 1008
+        },
+        "PROGRESS.log": {
+          "lines": 740
         }
       },
       "advanced": [],
