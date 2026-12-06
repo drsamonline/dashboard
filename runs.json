@@ -2,27 +2,6 @@
   "count": 40,
   "runs": [
     {
-      "id": "f18e3f349d8f",
-      "at": "2026-11-04T18:45:07Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advance open-materia-medica: the app's palette lived only in docs/play (875629d) so the demo was a better page than the app; index.html now equals its served twin and check 6 locks every page, proved to bite. health: app-builder #17 (4 red tests fixed, 18/18 green, plus a refused write is no longer silent) and Matneo #13 (manifest bootstrap - store and posts were publishing nothing to the site and reporting DEGRADED=[]). refresh: all four modes verified, publication blocked on 4 disabled workflows (owner).",
-      "files": {
-        "WORKLIST.md": {
-          "lines": 240
-        },
-        "STATE.json": {
-          "lines": 163
-        },
-        "PROGRESS.log": {
-          "lines": 33
-        }
-      },
-      "advanced": [],
-      "errors": [],
-      "retries": 0
-    },
-    {
       "id": "0120806f22a7",
       "at": "2026-11-05T06:46:22Z",
       "workflow": "forge-cycle",
@@ -729,6 +708,24 @@
       "advanced": [],
       "errors": [],
       "retries": 0
+    },
+    {
+      "id": "802908f6bb11",
+      "at": "2026-12-06T18:35Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced row 1 (The_Browser css_parser C4456, PR #37, -Wshadow 2->0 + parser smoke runs); health repair Hellgate PR #4 (19/19 claims); build none (37/37); refresh verified not republished (4 workflows green, 2 dispatch paths dead-lettered); sweep 36 repos, 3 red (feather needs an owner decision)",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 743
+        },
+        "PROGRESS.log": {
+          "lines": 891
+        },
+        "STATE.json": {
+          "lines": 1011
+        }
+      }
     }
   ],
   "lost_lines": []
