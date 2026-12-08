@@ -2,52 +2,6 @@
   "count": 40,
   "runs": [
     {
-      "id": "0120806f22a7",
-      "at": "2026-11-05T06:46:22Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "built game-kit v1.2.0 (voxel world, greedy meshing 256x, edit ops, seeded 3-D noise, terrain, Tiled reader; 115/115 from a fresh clone, checked to bite 3 ways; CI 41982062872); refresh UNBLOCKED by re-enabling 7 auto-disabled schedules through the connector (dashboard 41982226782, Matneo store 41982225919, posts 41982226528, knowledge 41982226460); health: new-app scope + state-set race diagnosed from the log and fixed in PR 44",
-      "files": {
-        "PROGRESS.log": {
-          "lines": 43
-        },
-        "STATE.json": {
-          "lines": 166
-        },
-        "registry/deps.json": {
-          "lines": 223
-        }
-      },
-      "advanced": [],
-      "errors": [],
-      "retries": 0
-    },
-    {
-      "id": "c4a91b7e55d1",
-      "at": "2026-11-05T12:45:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advance retro-strike 1.4.1: a saved run is data, never trusted - cleanSave() gate (position inside the arena, hp inside maxhp, a real weapon, finite numbers, unplaceable enemies dropped) or SAVE UNREADABLE - NEW RUN; saveQuit() keeps the run when the save failed. 49 new assertions (tools/test-save.mjs) wired into test.yml, checked to bite 3 ways; 12/12 + 49/49; CI 42028803603. Also closed retro-strike's red Test (stale docs/play build). health: app-panchang PR 4 (stamp drift after the 11-04 sweep + the offline guard counting an <a href> as a cross-origin load; 204/0 locally); Matneo PR 15 (store and posts refresh had published nothing - both served paths unrecorded in MANIFEST.json, write skipped, job green). refresh: all four modes DEGRADED: []; plan block stale 102 -> 111, knowledge unreachable to the App. kit-game-kit-v2 left open on purpose.",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "WORKLIST.md": "forge",
-        "retro-strike": "https://github.com/drsamonline/retro-strike/commit/a0f68a0",
-        "retro-strike-ci": "https://github.com/drsamonline/retro-strike/actions/runs/42028803603",
-        "app-panchang-pr": "https://github.com/drsamonline/app-panchang/pull/4",
-        "matneo-pr": "https://github.com/drsamonline/Matneo/pull/15"
-      },
-      "advanced": [
-        "retro-strike"
-      ],
-      "errors": [
-        "plan block stale: knowledge says 102 repos, a fresh run measures 111 - knowledge is 403 to the App, cannot dispatch",
-        "6 more repos carry the same post-sweep stamp drift as app-panchang - each needs its own verified PR",
-        "ai-bridge CI, ULTIMATE-WINDOWS-OPTIMIZER CI, The_Browser Build, conqueror-os sw-3.2.0, drsamonline pages still red - untouched"
-      ],
-      "retries": 0
-    },
-    {
       "id": "6b1f0d84c2ae",
       "at": "2026-11-06T00:45:00Z",
       "workflow": "forge-cycle",
@@ -726,6 +680,33 @@
           "lines": 1011
         }
       }
+    },
+    {
+      "id": "71fc5245ea0b",
+      "at": "2026-12-07T20:23:45Z",
+      "workflow": "repo-learning",
+      "outcome": "ok",
+      "note": "weekly lessons from the record: 46 runs, 115 in the harvest queue; detectors, the harvest queue, and work that repeats",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "ad93e6f1a313",
+      "at": "2026-12-08T12:31Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced row 5 (HMS B119 patient_days: the fourteenth indicator, the bed-day denominator PSQ.3 rates divide by; 15 tests, four mutations red, suite 1245 passed, CI green on main); health repair of the asset-declaration class - game-kit #4, audio-kit #4, kinemotif #3; build none (37/37); refresh verified in all four modes, nothing published (dispatch dead-lettered)",
+      "files": {
+        "hms": "backend/app/services/indicators.py",
+        "tests": "backend/tests/test_batch119_patient_days.py"
+      },
+      "advanced": [
+        "advance-hms-patient-days"
+      ],
+      "errors": [],
+      "retries": 0
     }
   ],
   "lost_lines": []
