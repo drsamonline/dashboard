@@ -2,60 +2,6 @@
   "count": 40,
   "runs": [
     {
-      "id": "6b1f0d84c2ae",
-      "at": "2026-11-06T00:45:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advance HMS 2cbf987: the page sweep had deleted frontend/index.html - the client shell app.py mounts at / - so GET / was 404, 17 contract tests failed and main was red; restored + HHMS-PAGE-MARKER + 3-test guard (checked to bite), 569 passed/2 skipped, CI 42086233028. health: ai-bridge PR 3 (Landing page failing silently since the redesign - a check that named one screenshot; the new page was never published), Matneo PR 15 merged (store and posts published nothing), app-builder PR 18 (GitHub 422s an issue search with no is:issue/is:pull-request; community() UNKNOWN, attention() silently empty). refresh: all four modes, DEGRADED [] with the fix, all four outputs dispatched through the connector.",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "WORKLIST.md": "forge",
-        "HMS": "https://github.com/drsamonline/HMS/commit/2cbf987",
-        "HMS-ci": "https://github.com/drsamonline/HMS/actions/runs/42086233028",
-        "ai-bridge-pr": "https://github.com/drsamonline/ai-bridge/pull/3",
-        "app-builder-pr": "https://github.com/drsamonline/app-builder/pull/18",
-        "matneo-pr": "https://github.com/drsamonline/Matneo/pull/15"
-      },
-      "advanced": [
-        "HMS"
-      ],
-      "errors": [
-        "The_Browser Build and ULTIMATE-WINDOWS-OPTIMIZER CI stay red - no C++/Windows toolchain here (owner-deferred)",
-        "6 repos still carry the 2026-11-04 sweep stamp drift (app-poets-studio, app-image-toolkit, base-bench, canteen-lan, idle-city, lockhtml)"
-      ],
-      "retries": 0
-    },
-    {
-      "id": "a7c4e1b90d32",
-      "at": "2026-11-06T06:20:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "build kit-game-kit-v2 piece: game-kit 1.3.0 sprite batching f5d5d55 - Game.atlas + Game.SpriteBatch, 2,000 sprites -> 4 draw calls, a buffer that spills instead of dropping the tail, a stable z order, missing frames counted; 141/0 (26 new) checked to bite 4 ways; CI 42137796067. health: the 2026-11-05 page sweep broke app entry pages across the estate - restored app-lantern 7d4c040 (80/0), whispering-body-first-aid 646b9a0 (28/0, the suite could not even run), TTB 279616a (all four packages build); app-builder PR 18 merged 541f3f9 (dashboard community/attention); five transient runs re-run. refresh: four modes, dashboard/store/posts run locally and all four outputs dispatched through the connector. kit-game-kit-v2 stays open (scene graph, code-audio).",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "WORKLIST.md": "forge",
-        "game-kit": "https://github.com/drsamonline/game-kit/commit/f5d5d55",
-        "game-kit-ci": "https://github.com/drsamonline/game-kit/actions/runs/42137796067",
-        "app-lantern": "https://github.com/drsamonline/app-lantern/commit/7d4c040",
-        "whispering-body-first-aid": "https://github.com/drsamonline/whispering-body-first-aid/commit/646b9a0",
-        "TTB": "https://github.com/drsamonline/TTB/commit/279616a",
-        "app-builder-pr": "https://github.com/drsamonline/app-builder/pull/18",
-        "report": "REPORTS/2026-11-06-page-sweep-damage.md"
-      },
-      "advanced": [],
-      "errors": [],
-      "retries": 5
-    },
-    {
-      "id": "3ba078a8b600",
-      "at": "2026-11-06T12:52:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "build: game-kit 1.5.0 scene graph d868af1 (214/0, 36 new, mutation-tested ten ways) closes P3 kit-game-kit-v2 at 1/6. health: app-builder's suite had been red since 09:59Z - two tests conflated an unknown fleet scan with an unreadable run history, and DEGRADED/FAILED are module globals nobody cleared between tests; PR https://github.com/drsamonline/app-builder/pull/19, 20/0, checked to bite three ways. refresh: four modes verified locally (DEGRADED [], 0 failed URLs) and published by dispatch - dashboard 42220531870, Matneo store 42220532701, knowledge dispatched. open for the owner: Matneo blog refresh is still red and its repair PR https://github.com/drsamonline/Matneo/pull/16 is CLEAN but unmerged - not retried, because a re-run without the fix is the blind retry the policy forbids."
-    },
-    {
       "id": "28686ebf642b",
       "at": "2026-11-07T00:52:00Z",
       "workflow": "forge-cycle",
@@ -704,6 +650,45 @@
       },
       "advanced": [
         "advance-hms-patient-days"
+      ],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "206c473eacc8",
+      "at": "2026-12-08T19:21:47Z",
+      "workflow": "code-compression",
+      "outcome": "ok",
+      "note": "size report: 33 pages, 2083 KB raw, 477 KB gzip, 2 over budget",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "925fc6282fa7",
+      "at": "2026-12-09T23:15:43Z",
+      "workflow": "self-diagnose",
+      "outcome": "ok",
+      "note": "machinery check: 443 workflows, 63 scheduled, 30 errors, 1 not firing",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "ade13c5a4723",
+      "at": "2026-12-10T06:35Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advance row 5 (HMS B123: the safety incident register - Incident with five database CHECK rules, eight indicators, spine 21->29, three PSQ.3 families to six, 41 tests, five mutations four red and one green-and-recorded, suite 1300->1341); build none (37/37, next none); refresh verified in all four modes, nothing published (dispatch dead-lettered at 3/3); health swept 203 repos - the four startup_failures now have a named cause (missing actions:write in the caller) and the fix PR is already open and unmerged in all four",
+      "files": {
+        "model": "backend/app/models/incident.py",
+        "migration": "backend/alembic/versions/0049_incident_register.py",
+        "tests": "backend/tests/test_batch123_incident_register.py"
+      },
+      "advanced": [
+        "advance-hms-incident-register"
       ],
       "errors": [],
       "retries": 0
