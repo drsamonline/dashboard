@@ -100,7 +100,10 @@ def count(exe: str, path: Path) -> dict:
         "code": code,
         "comments": comments,
         "blanks": blanks,
-        "languages": dict(sorted(langs.items(), key=lambda kv: -kv[1]["code"])[:6]),
+        # Every language, not the top six. A consumer that sums this file must get the
+        # same total the file reports; truncating here made the profile card's figure
+        # disagree with totals.code by ~700 lines and nothing said so.
+        "languages": dict(sorted(langs.items(), key=lambda kv: -kv[1]["code"])),
     }
 
 
