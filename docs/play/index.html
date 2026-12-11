@@ -314,6 +314,21 @@ fetch("data.json",{cache:"no-store"}).then(function(r){return r.json()}).then(fu
   $("cards").innerHTML=(d.cards||[]).map(function(c,i){return '<div class="kpi '+kpiClass(i)+'" style="animation-delay:'+(i*60)+'ms"><div class="k">'+esc(c.title)+'</div><div class="v" data-count="'+parseInt(String(c.value).replace(/\D/g,"")||"0",10)+'">'+esc(c.value)+'</div></div>'}).join("");
   [].forEach.call(document.querySelectorAll(".kpi .v[data-count]"),function(el){var n=parseInt(el.getAttribute("data-count"),10);if(n&&/^\d+$/.test(el.textContent.trim()))countUp(el,n)});
 
+  // Lines of code — a SECOND file on purpose. loc.json comes from tokei in its own
+  // weekly job (loc.yml) because counting needs clones and the refresh above must stay
+  // API-only. If the file is missing or stale the card is simply absent; a metric that
+  // cannot be produced must not look like a metric that is zero.
+  fetch("loc.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(L){
+    if(!L||!L.totals||!L.totals.code)return;
+    var n=L.repos?L.repos.length:0;
+    var div=document.createElement("div");
+    div.className="kpi "+kpiClass(5);
+    div.title="tokei "+String(L.tokei||"").split(" ").pop()+" · generated "+(L.generated||"")+" · "+n+" repos";
+    div.innerHTML='<div class="k">Lines of code</div><div class="v" data-count="'+parseInt(L.totals.code,10)+'">'+Number(L.totals.code).toLocaleString("en-IN")+'</div>';
+    var box=$("cards"); if(box)box.appendChild(div);
+    var v=div.querySelector(".v[data-count]"); if(v)countUp(v,parseInt(L.totals.code,10));
+  }).catch(function(){/* no loc.json yet: the card is absent, not zero */});
+
   var pl=d.plan||null;
   if(pl&&pl.planned){
     // Delivered, not name-matched. The old panel measured the overlap between the

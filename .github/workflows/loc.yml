@@ -98,6 +98,9 @@ jobs:
           ARGS="--repos-file repos.txt --out loc.json"
           if [ -n "$LIMIT" ]; then ARGS="$ARGS --limit $LIMIT"; fi
           python3 tools/loc-metrics.py $ARGS
+          # The page fetches from docs/play/ beside data.json, which is also published in
+          # both places. Writing one and not the other is how a card silently never appears.
+          mkdir -p docs/play && cp loc.json docs/play/loc.json
 
       - name: Commit if it changed
         run: |
@@ -108,7 +111,7 @@ jobs:
           git config user.email "sohilmomin2000@gmail.com"
           # Only add files that exist: `git add` fails the whole step on a missing path,
           # which is how the refresh job once went green-but-empty.
-          for f in loc.json; do [ -f "$f" ] && git add "$f"; done
+          for f in loc.json docs/play/loc.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then
             echo "loc.json unchanged"
           else
