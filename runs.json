@@ -2,31 +2,6 @@
   "count": 40,
   "runs": [
     {
-      "id": "28686ebf642b",
-      "at": "2026-11-07T00:52:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "build: P3 CLOSED 2/6 -> 6/6 (39 of 49) - ui-kit (31+22 assertions), ml-kit (22), audio-kit (54) and lib-van-ui (decided, docs/lib-van-ui-decision.md) were all done and unrecorded; re-run from fresh clones, CI green, Pages built, evidence seeded. health: the 2026-11-06 support block broke five repos' no-network tests because the assertion scanned href as if a link were a load; four green repair PRs had been sitting unmerged and were merged (app-panchang#4 c970127, app-builder#19 8611b8a, canteen-lan#3 bce7519, lockhtml#6 c150d99), app-panchang Test and app-builder tests green on main; LEARNINGS 13 written; a duplicate app-panchang PR was closed with a comment. Matneo blog: PR#16 merged (52d8c60) then DEAD-LETTERED at attempt 3 - not dispatched. refresh: dashboard 42320354670, Matneo store 42320367459 success, knowledge dispatched, all through the connector (App 403). open for the owner: the kit classification and the false 'deps.json 16 kits' claim.",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "BACKLOG.md": "forge",
-        "LEARNINGS.md": "forge",
-        "app-panchang-pr": "https://github.com/drsamonline/app-panchang/pull/4",
-        "app-builder-pr": "https://github.com/drsamonline/app-builder/pull/19",
-        "canteen-lan-pr": "https://github.com/drsamonline/canteen-lan/pull/3",
-        "lockhtml-pr": "https://github.com/drsamonline/lockhtml/pull/6",
-        "matneo-pr": "https://github.com/drsamonline/Matneo/pull/16"
-      },
-      "advanced": [],
-      "errors": [
-        "Matneo blog refresh dead-lettered at 3 of 3 attempts (STATE.json blocked) - the fix is merged, one dispatch would settle it, and that is the owner's call",
-        "the kit classification has three numbers (deps.json 14, repos.json role 'product' for four live kits, catalog 13) and needs the owner",
-        "dashboard#8 conflicts with main and needs a rebase; ai-bridge#3 is UNSTABLE",
-        "page-sweep damage still red: offline-pdf-toolkit (over the 160 KB budget), remedy-relationship-explorer (no app.html), whispering-body-first-aid (demo is not the app), neon-engine tests"
-      ]
-    },
-    {
       "id": "5e0f3c7a91bd",
       "at": "2026-11-07T12:35:00Z",
       "workflow": "forge-cycle",
@@ -690,6 +665,27 @@
       "advanced": [
         "advance-hms-incident-register"
       ],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "13d48c506a7d",
+      "at": "2026-12-13T00:42:13Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advance row 7 lexora (index cost measured, probe layout half found seed-dependent), refresh verification only, health: All4ONE count fix on PR #34",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 961
+        },
+        "STATE.json": {
+          "lines": 1104
+        },
+        "PROGRESS.log": {
+          "lines": 1135
+        }
+      },
+      "advanced": [],
       "errors": [],
       "retries": 0
     }
