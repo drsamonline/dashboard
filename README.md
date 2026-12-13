@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="dashboard — Live status of the drsamonline system — the repo fleet, build health, downloads and the store." width="100%">
+  <img src="assets/readme/card.svg" alt="dashboard: Live status of the drsamonline system - the repo fleet, build health, downloads and the store." width="100%">
 </p>
 <!-- visual:end -->
 
