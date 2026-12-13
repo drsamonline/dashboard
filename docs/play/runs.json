@@ -2,207 +2,6 @@
   "count": 40,
   "runs": [
     {
-      "id": "a71e4c9b0d32",
-      "at": "2026-11-02T19:00:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "closed rule-rule-shape (P1) with tools/rules.py green at 9/9 rules, BACKLOG regenerated to 33 of 49; recorded the fourth credential failure in PROMPTS/access.md + registry/false-completions.md; credential-guard --check green; refresh outputs already current (dashboard/Matneo/knowledge ~10.3h, nothing dispatched); fleet health 100 public repos: 3 red - ziptastic vendor-check (28 stale .gitmodules entries, fix built and verified locally, not landed), ai-bridge Windows file-write tests, audit health (downstream of forge health.yml/new-app.yml); ziptastic fix landed as PR#2 (28 problems -> vendor OK, verified locally); credential-guard green in CI on this commit (41505808633); ziptastic PR#2 MERGED (squash 11ac555), vendor-check green on main (41507969773)",
-      "files": {
-        "BACKLOG.md": "forge",
-        "registry/backlog-done.json": "forge",
-        "PROMPTS/access.md": "forge",
-        "registry/false-completions.md": "forge",
-        "forge": "https://github.com/drsamonline/forge/commit/051a9215ca06e878ea25cf8c3a3b4e335cf7f14e",
-        "ziptastic-pr": "https://github.com/drsamonline/ziptastic/pull/2",
-        "ziptastic-merge": "https://github.com/drsamonline/ziptastic/commit/11ac5556be2096c7d8ea0be3cb68c422098d63f3"
-      },
-      "advanced": [],
-      "errors": [
-        "forge new-app.yml / kit-audit.yml / log-append.yml still failing - cause unread, not retried",
-        "ai-bridge CI: 4 Windows file-write test failures - untouched"
-      ],
-      "retries": 0
-    },
-    {
-      "id": "aa7b33d6f742",
-      "at": "2026-11-03T14:48:21Z",
-      "workflow": "code-compression",
-      "outcome": "ok",
-      "note": "size report: 38 pages, 4564 KB raw, 1622 KB gzip, 4 over budget",
-      "files": {},
-      "advanced": [],
-      "errors": [],
-      "retries": 0
-    },
-    {
-      "id": "b7f3c1a9e204",
-      "at": "2026-11-04T12:45:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advance Aethelgard-Engine: the red test was the defect (index.html wiring in an engine-only repo) and the service worker precached 16 files that do not exist here, so addAll rejected and nothing was cached; .md made network-first; test9.js 14 assertions checked to bite; CI green 41830743178. health: audit PR #3 (health.yml's deploy-pages 400 - two publishers, one impossible). refresh BLOCKED: all four refresh workflows are disabled_manually and cannot be dispatched.",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "WORKLIST.md": "forge",
-        "aethelgard": "https://github.com/drsamonline/aethelgard-rpg-engine/commit/51eb4e5",
-        "aethelgard-ci": "https://github.com/drsamonline/aethelgard-rpg-engine/actions/runs/41830743178",
-        "audit-pr": "https://github.com/drsamonline/audit/pull/3"
-      },
-      "advanced": [
-        "Aethelgard-Engine"
-      ],
-      "errors": [
-        "refresh workflows disabled_manually - cannot dispatch"
-      ],
-      "retries": 0
-    },
-    {
-      "id": "f18e3f349d8f",
-      "at": "2026-11-04T18:45:07Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advance open-materia-medica: the app's palette lived only in docs/play (875629d) so the demo was a better page than the app; index.html now equals its served twin and check 6 locks every page, proved to bite. health: app-builder #17 (4 red tests fixed, 18/18 green, plus a refused write is no longer silent) and Matneo #13 (manifest bootstrap - store and posts were publishing nothing to the site and reporting DEGRADED=[]). refresh: all four modes verified, publication blocked on 4 disabled workflows (owner).",
-      "files": {
-        "WORKLIST.md": {
-          "lines": 240
-        },
-        "STATE.json": {
-          "lines": 163
-        },
-        "PROGRESS.log": {
-          "lines": 33
-        }
-      },
-      "advanced": [],
-      "errors": [],
-      "retries": 0
-    },
-    {
-      "id": "0120806f22a7",
-      "at": "2026-11-05T06:46:22Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "built game-kit v1.2.0 (voxel world, greedy meshing 256x, edit ops, seeded 3-D noise, terrain, Tiled reader; 115/115 from a fresh clone, checked to bite 3 ways; CI 41982062872); refresh UNBLOCKED by re-enabling 7 auto-disabled schedules through the connector (dashboard 41982226782, Matneo store 41982225919, posts 41982226528, knowledge 41982226460); health: new-app scope + state-set race diagnosed from the log and fixed in PR 44",
-      "files": {
-        "PROGRESS.log": {
-          "lines": 43
-        },
-        "STATE.json": {
-          "lines": 166
-        },
-        "registry/deps.json": {
-          "lines": 223
-        }
-      },
-      "advanced": [],
-      "errors": [],
-      "retries": 0
-    },
-    {
-      "id": "c4a91b7e55d1",
-      "at": "2026-11-05T12:45:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advance retro-strike 1.4.1: a saved run is data, never trusted - cleanSave() gate (position inside the arena, hp inside maxhp, a real weapon, finite numbers, unplaceable enemies dropped) or SAVE UNREADABLE - NEW RUN; saveQuit() keeps the run when the save failed. 49 new assertions (tools/test-save.mjs) wired into test.yml, checked to bite 3 ways; 12/12 + 49/49; CI 42028803603. Also closed retro-strike's red Test (stale docs/play build). health: app-panchang PR 4 (stamp drift after the 11-04 sweep + the offline guard counting an <a href> as a cross-origin load; 204/0 locally); Matneo PR 15 (store and posts refresh had published nothing - both served paths unrecorded in MANIFEST.json, write skipped, job green). refresh: all four modes DEGRADED: []; plan block stale 102 -> 111, knowledge unreachable to the App. kit-game-kit-v2 left open on purpose.",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "WORKLIST.md": "forge",
-        "retro-strike": "https://github.com/drsamonline/retro-strike/commit/a0f68a0",
-        "retro-strike-ci": "https://github.com/drsamonline/retro-strike/actions/runs/42028803603",
-        "app-panchang-pr": "https://github.com/drsamonline/app-panchang/pull/4",
-        "matneo-pr": "https://github.com/drsamonline/Matneo/pull/15"
-      },
-      "advanced": [
-        "retro-strike"
-      ],
-      "errors": [
-        "plan block stale: knowledge says 102 repos, a fresh run measures 111 - knowledge is 403 to the App, cannot dispatch",
-        "6 more repos carry the same post-sweep stamp drift as app-panchang - each needs its own verified PR",
-        "ai-bridge CI, ULTIMATE-WINDOWS-OPTIMIZER CI, The_Browser Build, conqueror-os sw-3.2.0, drsamonline pages still red - untouched"
-      ],
-      "retries": 0
-    },
-    {
-      "id": "6b1f0d84c2ae",
-      "at": "2026-11-06T00:45:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advance HMS 2cbf987: the page sweep had deleted frontend/index.html - the client shell app.py mounts at / - so GET / was 404, 17 contract tests failed and main was red; restored + HHMS-PAGE-MARKER + 3-test guard (checked to bite), 569 passed/2 skipped, CI 42086233028. health: ai-bridge PR 3 (Landing page failing silently since the redesign - a check that named one screenshot; the new page was never published), Matneo PR 15 merged (store and posts published nothing), app-builder PR 18 (GitHub 422s an issue search with no is:issue/is:pull-request; community() UNKNOWN, attention() silently empty). refresh: all four modes, DEGRADED [] with the fix, all four outputs dispatched through the connector.",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "WORKLIST.md": "forge",
-        "HMS": "https://github.com/drsamonline/HMS/commit/2cbf987",
-        "HMS-ci": "https://github.com/drsamonline/HMS/actions/runs/42086233028",
-        "ai-bridge-pr": "https://github.com/drsamonline/ai-bridge/pull/3",
-        "app-builder-pr": "https://github.com/drsamonline/app-builder/pull/18",
-        "matneo-pr": "https://github.com/drsamonline/Matneo/pull/15"
-      },
-      "advanced": [
-        "HMS"
-      ],
-      "errors": [
-        "The_Browser Build and ULTIMATE-WINDOWS-OPTIMIZER CI stay red - no C++/Windows toolchain here (owner-deferred)",
-        "6 repos still carry the 2026-11-04 sweep stamp drift (app-poets-studio, app-image-toolkit, base-bench, canteen-lan, idle-city, lockhtml)"
-      ],
-      "retries": 0
-    },
-    {
-      "id": "a7c4e1b90d32",
-      "at": "2026-11-06T06:20:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "build kit-game-kit-v2 piece: game-kit 1.3.0 sprite batching f5d5d55 - Game.atlas + Game.SpriteBatch, 2,000 sprites -> 4 draw calls, a buffer that spills instead of dropping the tail, a stable z order, missing frames counted; 141/0 (26 new) checked to bite 4 ways; CI 42137796067. health: the 2026-11-05 page sweep broke app entry pages across the estate - restored app-lantern 7d4c040 (80/0), whispering-body-first-aid 646b9a0 (28/0, the suite could not even run), TTB 279616a (all four packages build); app-builder PR 18 merged 541f3f9 (dashboard community/attention); five transient runs re-run. refresh: four modes, dashboard/store/posts run locally and all four outputs dispatched through the connector. kit-game-kit-v2 stays open (scene graph, code-audio).",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "WORKLIST.md": "forge",
-        "game-kit": "https://github.com/drsamonline/game-kit/commit/f5d5d55",
-        "game-kit-ci": "https://github.com/drsamonline/game-kit/actions/runs/42137796067",
-        "app-lantern": "https://github.com/drsamonline/app-lantern/commit/7d4c040",
-        "whispering-body-first-aid": "https://github.com/drsamonline/whispering-body-first-aid/commit/646b9a0",
-        "TTB": "https://github.com/drsamonline/TTB/commit/279616a",
-        "app-builder-pr": "https://github.com/drsamonline/app-builder/pull/18",
-        "report": "REPORTS/2026-11-06-page-sweep-damage.md"
-      },
-      "advanced": [],
-      "errors": [],
-      "retries": 5
-    },
-    {
-      "id": "3ba078a8b600",
-      "at": "2026-11-06T12:52:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "build: game-kit 1.5.0 scene graph d868af1 (214/0, 36 new, mutation-tested ten ways) closes P3 kit-game-kit-v2 at 1/6. health: app-builder's suite had been red since 09:59Z - two tests conflated an unknown fleet scan with an unreadable run history, and DEGRADED/FAILED are module globals nobody cleared between tests; PR https://github.com/drsamonline/app-builder/pull/19, 20/0, checked to bite three ways. refresh: four modes verified locally (DEGRADED [], 0 failed URLs) and published by dispatch - dashboard 42220531870, Matneo store 42220532701, knowledge dispatched. open for the owner: Matneo blog refresh is still red and its repair PR https://github.com/drsamonline/Matneo/pull/16 is CLEAN but unmerged - not retried, because a re-run without the fix is the blind retry the policy forbids."
-    },
-    {
-      "id": "28686ebf642b",
-      "at": "2026-11-07T00:52:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "build: P3 CLOSED 2/6 -> 6/6 (39 of 49) - ui-kit (31+22 assertions), ml-kit (22), audio-kit (54) and lib-van-ui (decided, docs/lib-van-ui-decision.md) were all done and unrecorded; re-run from fresh clones, CI green, Pages built, evidence seeded. health: the 2026-11-06 support block broke five repos' no-network tests because the assertion scanned href as if a link were a load; four green repair PRs had been sitting unmerged and were merged (app-panchang#4 c970127, app-builder#19 8611b8a, canteen-lan#3 bce7519, lockhtml#6 c150d99), app-panchang Test and app-builder tests green on main; LEARNINGS 13 written; a duplicate app-panchang PR was closed with a comment. Matneo blog: PR#16 merged (52d8c60) then DEAD-LETTERED at attempt 3 - not dispatched. refresh: dashboard 42320354670, Matneo store 42320367459 success, knowledge dispatched, all through the connector (App 403). open for the owner: the kit classification and the false 'deps.json 16 kits' claim.",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "BACKLOG.md": "forge",
-        "LEARNINGS.md": "forge",
-        "app-panchang-pr": "https://github.com/drsamonline/app-panchang/pull/4",
-        "app-builder-pr": "https://github.com/drsamonline/app-builder/pull/19",
-        "canteen-lan-pr": "https://github.com/drsamonline/canteen-lan/pull/3",
-        "lockhtml-pr": "https://github.com/drsamonline/lockhtml/pull/6",
-        "matneo-pr": "https://github.com/drsamonline/Matneo/pull/16"
-      },
-      "advanced": [],
-      "errors": [
-        "Matneo blog refresh dead-lettered at 3 of 3 attempts (STATE.json blocked) - the fix is merged, one dispatch would settle it, and that is the owner's call",
-        "the kit classification has three numbers (deps.json 14, repos.json role 'product' for four live kits, catalog 13) and needs the owner",
-        "dashboard#8 conflicts with main and needs a rebase; ai-bridge#3 is UNSTABLE",
-        "page-sweep damage still red: offline-pdf-toolkit (over the 160 KB budget), remedy-relationship-explorer (no app.html), whispering-body-first-aid (demo is not the app), neon-engine tests"
-      ]
-    },
-    {
       "id": "5e0f3c7a91bd",
       "at": "2026-11-07T12:35:00Z",
       "workflow": "forge-cycle",
@@ -730,6 +529,164 @@
       "errors": [
         "0"
       ],
+      "retries": 0
+    },
+    {
+      "id": "5d905dd81387",
+      "at": "2026-12-03T10:09:45Z",
+      "workflow": "self-diagnose",
+      "outcome": "ok",
+      "note": "machinery check: 424 workflows, 62 scheduled, 36 errors, 5 not firing",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "a13b45dcab84",
+      "at": "2026-12-05T18:56:10Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "row 1 The_Browser advanced (PR #36): the window tests report their shell commands' status, so Build Aetheris builds the SDL2 job again; all four refresh modes verified, nothing published (dispatch 403)",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 661
+        },
+        "PROGRESS.log": {
+          "lines": 727
+        },
+        "STATE.json": {
+          "lines": 995
+        }
+      },
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "91c56f7354b3",
+      "at": "2026-12-06T06:56:19Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced row 3 (CLDR /du, PR #22, 26/26 + five mutations); health repair widgets-kit PR #2 (224/224, CI test PASS); build none (37/37); refresh 4 modes DEGRADED [], nothing published; sweep 28 repos, 3 red",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 743
+        },
+        "STATE.json": {
+          "lines": 1008
+        },
+        "PROGRESS.log": {
+          "lines": 740
+        }
+      },
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "802908f6bb11",
+      "at": "2026-12-06T18:35Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced row 1 (The_Browser css_parser C4456, PR #37, -Wshadow 2->0 + parser smoke runs); health repair Hellgate PR #4 (19/19 claims); build none (37/37); refresh verified not republished (4 workflows green, 2 dispatch paths dead-lettered); sweep 36 repos, 3 red (feather needs an owner decision)",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 743
+        },
+        "PROGRESS.log": {
+          "lines": 891
+        },
+        "STATE.json": {
+          "lines": 1011
+        }
+      }
+    },
+    {
+      "id": "71fc5245ea0b",
+      "at": "2026-12-07T20:23:45Z",
+      "workflow": "repo-learning",
+      "outcome": "ok",
+      "note": "weekly lessons from the record: 46 runs, 115 in the harvest queue; detectors, the harvest queue, and work that repeats",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "ad93e6f1a313",
+      "at": "2026-12-08T12:31Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advanced row 5 (HMS B119 patient_days: the fourteenth indicator, the bed-day denominator PSQ.3 rates divide by; 15 tests, four mutations red, suite 1245 passed, CI green on main); health repair of the asset-declaration class - game-kit #4, audio-kit #4, kinemotif #3; build none (37/37); refresh verified in all four modes, nothing published (dispatch dead-lettered)",
+      "files": {
+        "hms": "backend/app/services/indicators.py",
+        "tests": "backend/tests/test_batch119_patient_days.py"
+      },
+      "advanced": [
+        "advance-hms-patient-days"
+      ],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "206c473eacc8",
+      "at": "2026-12-08T19:21:47Z",
+      "workflow": "code-compression",
+      "outcome": "ok",
+      "note": "size report: 33 pages, 2083 KB raw, 477 KB gzip, 2 over budget",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "925fc6282fa7",
+      "at": "2026-12-09T23:15:43Z",
+      "workflow": "self-diagnose",
+      "outcome": "ok",
+      "note": "machinery check: 443 workflows, 63 scheduled, 30 errors, 1 not firing",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "ade13c5a4723",
+      "at": "2026-12-10T06:35Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advance row 5 (HMS B123: the safety incident register - Incident with five database CHECK rules, eight indicators, spine 21->29, three PSQ.3 families to six, 41 tests, five mutations four red and one green-and-recorded, suite 1300->1341); build none (37/37, next none); refresh verified in all four modes, nothing published (dispatch dead-lettered at 3/3); health swept 203 repos - the four startup_failures now have a named cause (missing actions:write in the caller) and the fix PR is already open and unmerged in all four",
+      "files": {
+        "model": "backend/app/models/incident.py",
+        "migration": "backend/alembic/versions/0049_incident_register.py",
+        "tests": "backend/tests/test_batch123_incident_register.py"
+      },
+      "advanced": [
+        "advance-hms-incident-register"
+      ],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "13d48c506a7d",
+      "at": "2026-12-13T00:42:13Z",
+      "workflow": "forge-cycle",
+      "outcome": "ok",
+      "note": "advance row 7 lexora (index cost measured, probe layout half found seed-dependent), refresh verification only, health: All4ONE count fix on PR #34",
+      "files": {
+        "WORKLIST.md": {
+          "lines": 961
+        },
+        "STATE.json": {
+          "lines": 1104
+        },
+        "PROGRESS.log": {
+          "lines": 1135
+        }
+      },
+      "advanced": [],
+      "errors": [],
       "retries": 0
     }
   ],
