@@ -6,9 +6,16 @@
 </p>
 <!-- visual:end -->
 
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32)](LICENSE)
+<a href="LICENSE"><img alt="licence: PolyForm NC 1.0.0" src="docs/assets/badge-licence.svg"></a>
+<img alt="pages: GitHub Pages" src="docs/assets/badge-pages.svg">
+<img alt="offline: no telemetry" src="docs/assets/badge-offline.svg">
+
+<!-- Drawn by drsamonline/badge-kit, not fetched from an image service: this page is served from
+     GitHub Pages and promises no third-party request, so its own README should not make one. -->
 
 ![Screenshot](docs/shot.png)
+**Licence:** PolyForm Noncommercial 1.0.0 — see [LICENSE](LICENSE).
+
 A **public** status page for the whole fleet, served from **GitHub Pages** (public
 repo = free Pages, no paid plan). It shows every repo, its build health, its
 download links, and the store.
