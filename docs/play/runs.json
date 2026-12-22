@@ -2,82 +2,6 @@
   "count": 40,
   "runs": [
     {
-      "id": "5e0f3c7a91bd",
-      "at": "2026-11-07T12:35:00Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "build: P4 CLOSED 7/7 (44 of 49) - app-image-toolkit PR #2 merged 9092520; its only red was three assertions that grepped every https?:// and counted the support block's anchors as loads; 207/0, Test 42373233192 green, Pages built. health: the same defect repaired in three more repos - app-poets-studio b0dd99c on main (137/0, plus a badge assertion that accepts 'in CI'), base-bench PR #4 (119/0, plus no app script may call fetch/XHR/WebSocket/EventSource), app-organon-reader PR #2 (36/36 - docs/index.html is the landing page, docs/play/index.html is the app). Every new assertion mutation-tested. Fleet sweep: 113 repos, 16 red, 11 left with links and reasons. refresh: all four drsoam.py modes with no monkeypatch needed - curl is authenticated now - 113 repos/83 products, DEGRADED [], published by dispatch (dashboard 42373368037, knowledge 42373366906, Matneo store 42373366641 all SUCCESS). Matneo blog failed a 4th time on store/blog contention and stays dead-lettered, not retried.",
-      "files": {
-        "PROGRESS.log": "forge",
-        "STATE.json": "forge",
-        "BACKLOG.md": "forge",
-        "LEARNINGS.md": "forge",
-        "registry/backlog-done.json": "forge",
-        "app-image-toolkit-pr": "https://github.com/drsamonline/app-image-toolkit/pull/2",
-        "app-image-toolkit-ci": "https://github.com/drsamonline/app-image-toolkit/actions/runs/42373233192",
-        "app-poets-studio": "https://github.com/drsamonline/app-poets-studio/commit/b0dd99cc010e2d063bd80d28809d748606f60167",
-        "base-bench-pr": "https://github.com/drsamonline/base-bench/pull/4",
-        "app-organon-reader-pr": "https://github.com/drsamonline/app-organon-reader/pull/2",
-        "dashboard-refresh": "https://github.com/drsamonline/dashboard/actions/runs/42373368037",
-        "knowledge-refresh": "https://github.com/drsamonline/knowledge/actions/runs/42373366906",
-        "matneo-store": "https://github.com/drsamonline/Matneo/actions/runs/42373366641",
-        "matneo-blog": "https://github.com/drsamonline/Matneo/actions/runs/42373366325"
-      },
-      "advanced": [],
-      "errors": [
-        "Matneo blog refresh dead-lettered at 3 of 3 and red a 4th time - the cause is store.yml and blog.yml dispatched together pushing the same tree; the fix is a sequence, and the item stays blocked",
-        "the connector contents write ignored the branch parameter and committed app-poets-studio to main (green and tested, but no PR) - git push works from the sandbox, so use a branch",
-        "11 red runs left with links: app-weft-puzzles family strip, ai-bridge landing, whispering-body-first-aid, offline-pdf-toolkit budget (owner), neon-engine, The_Browser and UWO (no local toolchain), aethelgard-games, read-live-transform-app, bmi-bmr-tdee, idle-city, drsamonline pages",
-        "the kit classification still has three numbers and needs the owner"
-      ],
-      "retries": 0
-    },
-    {
-      "id": "25bbc0f2f8c2",
-      "at": "2026-11-08T12:51:12Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "system: decoded the six base64 truth files and guarded it (truth-files.py + workflow); fixed manifest-audit's #fragment writer; advance: row 4 idle-city page restore 31/31; refresh: four modes DEGRADED []; health: idle-city green, Matneo blog left dead-lettered",
-      "files": {
-        "WORKLIST.md": {
-          "lines": 373
-        },
-        "BACKLOG.md": {
-          "lines": 155
-        },
-        "STATE.json": {
-          "lines": 221
-        },
-        "PROGRESS.log": {
-          "lines": 100
-        }
-      },
-      "advanced": [],
-      "errors": [],
-      "retries": 0
-    },
-    {
-      "id": "82c3742bba8d",
-      "at": "2026-11-08T18:53:30Z",
-      "workflow": "forge-cycle",
-      "outcome": "ok",
-      "note": "advance: row 5 TTB -> v0.12.0 Semver compare & bump (564 tools, 40 assertions, 4 mutations caught); health: kitbox red Build+deploy repaired via app-builder PR #20 (adaptive icon learns icon.svg), Matneo blog left dead-lettered; refresh: four drsoam.py modes DEGRADED [], published by connector dispatch",
-      "files": {
-        "WORKLIST.md": {
-          "lines": 385
-        },
-        "STATE.json": {
-          "lines": 232
-        },
-        "PROGRESS.log": {
-          "lines": 105
-        }
-      },
-      "advanced": [],
-      "errors": [],
-      "retries": 0
-    },
-    {
       "id": "08fe32797775",
       "at": "2026-11-09T16:59:40Z",
       "workflow": "repo-learning",
@@ -685,6 +609,39 @@
           "lines": 1135
         }
       },
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "dbaac0ba9ef1",
+      "at": "2026-12-15T03:00:11Z",
+      "workflow": "repo-learning",
+      "outcome": "ok",
+      "note": "weekly lessons from the record: 52 runs, 115 in the harvest queue; detectors, the harvest queue, and work that repeats",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "7538564ddf07",
+      "at": "2026-12-16T02:50:35Z",
+      "workflow": "code-compression",
+      "outcome": "ok",
+      "note": "size report: 33 pages, 2087 KB raw, 478 KB gzip, 2 over budget",
+      "files": {},
+      "advanced": [],
+      "errors": [],
+      "retries": 0
+    },
+    {
+      "id": "97c192993c31",
+      "at": "2026-12-16T18:52:52Z",
+      "workflow": "self-diagnose",
+      "outcome": "ok",
+      "note": "machinery check: 471 workflows, 80 scheduled, 37 errors, 2 not firing",
+      "files": {},
       "advanced": [],
       "errors": [],
       "retries": 0
