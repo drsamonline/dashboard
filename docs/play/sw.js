@@ -8,11 +8,11 @@
    CI while that reader still clicked links to pages deleted weeks earlier and got
    a 404. Navigations are now network-first with the cache as the offline
    fallback, and C is bumped so existing caches are replaced. */
-var C = "dc-v3";
+var C = "dc-v4";
 // repo.html was deleted in the 2026-11-05 page audit. cache.addAll() rejects the
 // WHOLE list if one entry 404s, so its presence did not mean "no offline copy of
 // that page" - it meant the service worker never installed at all.
-var SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
+var SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./changes.json"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(C).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
 });
